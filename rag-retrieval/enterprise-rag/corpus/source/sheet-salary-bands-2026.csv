@@ -1,0 +1,47 @@
+pay_type,level,level_title,pay_zone,zone_description,currency,rate_basis,range_minimum,range_midpoint,range_maximum,requires_ceo_approval_above_midpoint
+Salaried,P1,Associate,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,49600,62000,74400,No
+Salaried,P2,Professional,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,62400,78000,93600,No
+Salaried,P3,Senior Professional,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,78400,98000,117600,No
+Salaried,P4,Lead,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,97600,122000,146400,No
+Salaried,P5,Principal,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,118400,148000,177600,No
+Salaried,M1,Manager,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,89600,112000,134400,No
+Salaried,M2,Senior Manager,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,107200,134000,160800,No
+Salaried,M3,Director,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,129600,162000,194400,No
+Salaried,M4,Senior Director,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,153600,192000,230400,No
+Salaried,M5,Vice President,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,annual,190400,238000,285600,Yes
+Salaried,P1,Associate,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,45600,57000,68400,No
+Salaried,P2,Professional,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,57600,72000,86400,No
+Salaried,P3,Senior Professional,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,72000,90000,108000,No
+Salaried,P4,Lead,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,89600,112000,134400,No
+Salaried,P5,Principal,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,108800,136000,163200,No
+Salaried,M1,Manager,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,82400,103000,123600,No
+Salaried,M2,Senior Manager,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,98800,123500,148200,No
+Salaried,M3,Director,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,119200,149000,178800,No
+Salaried,M4,Senior Director,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,141200,176500,211800,No
+Salaried,M5,Vice President,US-B,Reno Distribution Centre and all other U.S. locations,USD,annual,175200,219000,262800,Yes
+Salaried,P1,Associate,CA,Toronto Design Studio and Canada remote,CAD,annual,51200,64000,76800,No
+Salaried,P2,Professional,CA,Toronto Design Studio and Canada remote,CAD,annual,64000,80000,96000,No
+Salaried,P3,Senior Professional,CA,Toronto Design Studio and Canada remote,CAD,annual,80800,101000,121200,No
+Salaried,P4,Lead,CA,Toronto Design Studio and Canada remote,CAD,annual,100000,125000,150000,No
+Salaried,P5,Principal,CA,Toronto Design Studio and Canada remote,CAD,annual,121600,152000,182400,No
+Salaried,M1,Manager,CA,Toronto Design Studio and Canada remote,CAD,annual,92000,115000,138000,No
+Salaried,M2,Senior Manager,CA,Toronto Design Studio and Canada remote,CAD,annual,110400,138000,165600,No
+Salaried,M3,Director,CA,Toronto Design Studio and Canada remote,CAD,annual,132800,166000,199200,No
+Salaried,M4,Senior Director,CA,Toronto Design Studio and Canada remote,CAD,annual,156800,196000,235200,No
+Salaried,M5,Vice President,CA,Toronto Design Studio and Canada remote,CAD,annual,192000,240000,288000,Yes
+Salaried,P1,Associate,UK,London Office and UK remote,GBP,annual,28800,36000,43200,No
+Salaried,P2,Professional,UK,London Office and UK remote,GBP,annual,36800,46000,55200,No
+Salaried,P3,Senior Professional,UK,London Office and UK remote,GBP,annual,46400,58000,69600,No
+Salaried,P4,Lead,UK,London Office and UK remote,GBP,annual,57600,72000,86400,No
+Salaried,P5,Principal,UK,London Office and UK remote,GBP,annual,70400,88000,105600,No
+Salaried,M1,Manager,UK,London Office and UK remote,GBP,annual,52800,66000,79200,No
+Salaried,M2,Senior Manager,UK,London Office and UK remote,GBP,annual,63200,79000,94800,No
+Salaried,M3,Director,UK,London Office and UK remote,GBP,annual,76800,96000,115200,No
+Salaried,M4,Senior Director,UK,London Office and UK remote,GBP,annual,91200,114000,136800,No
+Salaried,M5,Vice President,UK,London Office and UK remote,GBP,annual,112000,140000,168000,Yes
+Hourly,H1,Retail Sales Associate,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,hourly,19.50,22.00,24.50,No
+Hourly,H2,Retail Shift Lead,US-A,"Alder Bay HQ, Alder Bay Repair Workshop, Portland, Seattle and San Francisco metro remote",USD,hourly,23.00,26.00,29.00,No
+Hourly,H1,Distribution Associate,US-B,Reno Distribution Centre and all other U.S. locations,USD,hourly,19.50,21.50,23.50,No
+Hourly,H2,Distribution Lead,US-B,Reno Distribution Centre and all other U.S. locations,USD,hourly,23.00,25.50,28.00,No
+Hourly,H1,Retail Sales Associate,CA,Toronto Design Studio and Canada remote,CAD,hourly,19.50,21.75,24.00,No
+Hourly,H2,Retail Shift Lead,CA,Toronto Design Studio and Canada remote,CAD,hourly,23.00,25.75,28.50,No

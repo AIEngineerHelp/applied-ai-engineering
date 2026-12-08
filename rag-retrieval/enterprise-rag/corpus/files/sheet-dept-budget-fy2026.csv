@@ -1,0 +1,19 @@
+cost_center,department,executive_owner,budget_owner,fte_budget,personnel_cost_usd_thousands,non_personnel_opex_usd_thousands,total_opex_usd_thousands,capex_usd_thousands,notes
+CC-100,Executive Office,Helena Marsh-Okafor,Helena Marsh-Okafor,9,5200,1900,7100,0,Includes Board fees and investor relations
+CC-110,Finance,Daniel Whitcombe,Leah Brannigan,44,5650,2310,7960,450,Capex: ERP replacement finance workstream
+CC-120,Legal and Compliance,Rosalind Achebe-Hart,Rosalind Achebe-Hart,11,2340,1650,3990,0,Includes external counsel retainer
+CC-130,People and Culture,Priya Venkataraman,Hollis Grundy-Mbeki,32,3880,2180,6060,0,Includes recruiting and HR systems
+CC-140,Information Technology,Gareth Ilunga,Samir Kowalczyk,48,6720,11800,18520,5200,Capex: ERP replacement phase 1
+CC-145,Information Security,Tomas Reyes-Lindqvist,Tomas Reyes-Lindqvist,14,2660,2950,5610,300,Managed detection partner contract
+CC-200,Product Design and Development,Ingrid Sato-Bell,Ingrid Sato-Bell,138,15900,6600,22500,900,98 FTE in Toronto Design Studio; 40 FTE in Alder Bay
+CC-210,Sourcing and Quality,Gareth Ilunga,Thuy Linh Halvorsen,38,4310,2100,6410,0,Factory audits and testing labs
+CC-300,Reno Distribution Centre,Gareth Ilunga,Arturo Pellegrini-Vance,300,17850,19400,37250,12600,Capex: automation phase 2 (packing and sortation)
+CC-310,Repair Workshop,Gareth Ilunga,Bettina Lowry-Quist,38,2390,640,3030,150,
+CC-400,Retail Stores,Naomi Feld-Arkwright,Naomi Feld-Arkwright,520,35400,41200,76600,6900,Capex: Boise and Calgary openings and two store refits
+CC-410,E-commerce,Naomi Feld-Arkwright,Jasper Ndiaye-Whitlock,58,7900,14300,22200,3400,Platform hosting and payments
+CC-500,Marketing,Ingrid Sato-Bell,Odile Marchetti-Crane,42,5150,38600,43750,0,"Brand, digital media and athlete program"
+CC-600,Wholesale Sales North America,Marco Delacroix-Ruiz,Marco Delacroix-Ruiz,36,5400,6300,11700,0,Includes sales commissions
+CC-610,Europe (London Office),Marco Delacroix-Ruiz,Callum Brightwater,80,7150,7800,14950,1600,Capex: London office relocation fit-out
+CC-700,Customer Care,Naomi Feld-Arkwright,Priscilla Oyelaran-Booth,48,2950,1520,4470,0,
+CC-900,Facilities and Corporate,Daniel Whitcombe,Leah Brannigan,12,980,12400,13380,500,"HQ lease, utilities, insurance"
+TOTAL,All departments,,,1468,131830,173650,305480,32000,Approved by the Board of Directors on December 10 2025

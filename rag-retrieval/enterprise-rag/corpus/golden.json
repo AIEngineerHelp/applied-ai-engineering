@@ -1,0 +1,957 @@
+[
+  {
+    "id": "q01",
+    "question": "What does VPN error VPN-809 mean and how do I fix it?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "rb-it-vpn-setup",
+      "faq-it"
+    ],
+    "answer": "VPN-809 means the network blocks the VPN ports (UDP 500 and 4500), common on hotel, airport and café Wi-Fi. In FernGate choose Settings → Protocol → Secure fallback (TCP 443) and reconnect; if it still fails, use a phone hotspot.",
+    "note": "Exact error code: BM25 matches the token VPN-809; embeddings blur it with other VPN-xxx codes."
+  },
+  {
+    "id": "q02",
+    "question": "What is expense code T-114?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "pol-fn-travel-expense"
+    ],
+    "answer": "T-114 is Lodging; it requires an itemized folio as the receipt.",
+    "note": "Exact expense code; neighbouring codes T-112 and T-116 look almost identical to an embedding model."
+  },
+  {
+    "id": "q03",
+    "question": "How much does the FH-TR-220 weigh?",
+    "role": "guest",
+    "category": "keyword",
+    "relevantDocs": [
+      "spec-fh-tr-220"
+    ],
+    "answer": "The FH-TR-220 is the Trailhead 2 Ultralight Tent; its minimum trail weight is 1.58 kg (3 lb 8 oz) and its packed weight is 1.82 kg (4 lb 0 oz).",
+    "note": "SKU lookup; the SKU string carries no semantic meaning for vector search."
+  },
+  {
+    "id": "q04",
+    "question": "What is POL-HR-030?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "pol-hr-remote-hybrid"
+    ],
+    "answer": "POL-HR-030 is the Remote and Hybrid Work Policy (Version 2, effective April 1, 2025).",
+    "note": "Policy number lookup."
+  },
+  {
+    "id": "q05",
+    "question": "What is form GH-1 and when must it be filed?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "pol-lg-anti-bribery-gifts"
+    ],
+    "answer": "GH-1 is the Gifts and Hospitality Declaration. Gifts and hospitality above US$25 given or received must be recorded on it within 10 business days, and pre-approval requests go on the same form at least 5 business days before the event.",
+    "note": "Form name lookup."
+  },
+  {
+    "id": "q06",
+    "question": "What does VPN-412 mean?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "rb-it-vpn-setup",
+      "faq-it"
+    ],
+    "answer": "VPN-412 means the device certificate expired or is missing. Use Self Service → Renew device certificate, restart the laptop, and connect again.",
+    "note": "Second error code, close to VPN-809 in embedding space."
+  },
+  {
+    "id": "q07",
+    "question": "What is form PR-9?",
+    "role": "employee",
+    "category": "keyword",
+    "relevantDocs": [
+      "pol-fn-procurement"
+    ],
+    "answer": "PR-9 is the Sole Source Justification form, approved by the Director of Procurement; sole-source purchases of US$250,000 or more also need CFO approval.",
+    "note": "Form code that differs from PR-7 by one character."
+  },
+  {
+    "id": "q08",
+    "question": "What is the floor hydrostatic head of the FH-BC-340?",
+    "role": "guest",
+    "category": "keyword",
+    "relevantDocs": [
+      "spec-fh-bc-340"
+    ],
+    "answer": "5,000 mm (150D polyester oxford, PU coated).",
+    "note": "SKU plus a spec-table cell; the Trailhead 2 page has a different floor rating (3,000 mm)."
+  },
+  {
+    "id": "q09",
+    "question": "How much time off can I take when my baby arrives?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-hr-parental-leave",
+      "handbook-employee-2026"
+    ],
+    "answer": "Every eligible parent gets 16 weeks of paid parental leave at 100% of base pay; a birthing parent also gets 6 weeks of paid medical recovery leave (8 weeks after a caesarean). Eligibility starts after 90 days of service.",
+    "note": "Vocabulary mismatch: 'baby arrives' vs 'parental leave', 'bonding leave'."
+  },
+  {
+    "id": "q10",
+    "question": "Can I work from Lisbon for a month?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-hr-remote-hybrid",
+      "faq-hr",
+      "faq-it"
+    ],
+    "answer": "Only up to 20 working days per calendar year in total, with an approved RW-2 Remote Work Abroad Request submitted at least 15 business days before travel; a full month of working days exceeds that limit.",
+    "note": "No shared keywords with 'working temporarily from another country'."
+  },
+  {
+    "id": "q11",
+    "question": "My boss keeps pushing me to fudge the sales numbers and I'm scared to say anything. Where can I go?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-lg-whistleblower"
+    ],
+    "answer": "Report it through the Speak Up line, anonymously if you prefer: 1-800-555-0147 (U.S. and Canada), 0800 555 0147 (UK) or speakup.fernhill.example. Concerns about financial reporting can also go to the Audit Committee Chair at auditchair@fernhill.example. Retaliation is prohibited.",
+    "note": "Colloquial wording for whistleblowing and financial misstatement."
+  },
+  {
+    "id": "q12",
+    "question": "Do we get paid time to go clean up a river or build trails?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-hr-pto-2026",
+      "handbook-employee-2026"
+    ],
+    "answer": "Yes. Full-time employees get two paid Stewardship Days per calendar year for volunteering with a registered non-profit (code STW).",
+    "note": "The policy calls it 'Stewardship Days'; the question never uses that term."
+  },
+  {
+    "id": "q13",
+    "question": "I typed the wrong thing too many times and now I can't get into my account. How long am I stuck?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "rb-it-password-mfa",
+      "faq-it"
+    ],
+    "answer": "The account locks for 30 minutes after 10 failed attempts. Wait 30 minutes, or reset your password through self-service, which unlocks it straight away.",
+    "note": "'can't get in' vs 'account lockout'."
+  },
+  {
+    "id": "q14",
+    "question": "How long do we hang on to old emails?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-it-data-classification-retention"
+    ],
+    "answer": "Email is retained for 3 years from the date sent or received, unless a legal hold applies.",
+    "note": "'hang on to' vs 'retention schedule'."
+  },
+  {
+    "id": "q15",
+    "question": "I left my work computer in a taxi. What should I do?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "rb-it-security-incident-reporting",
+      "faq-it"
+    ],
+    "answer": "Report it within 1 hour: call Security at extension 4911 or +1 541 555 0191 (24 hours) and email security@fernhill.example; then request a replacement on IT-REQ-04 with your incident number.",
+    "note": "'left in a taxi' vs 'lost or stolen device'."
+  },
+  {
+    "id": "q16",
+    "question": "Can I paste our customer spreadsheet into a free online chatbot to tidy it up?",
+    "role": "employee",
+    "category": "paraphrase",
+    "relevantDocs": [
+      "pol-it-acceptable-use",
+      "pol-it-data-classification-retention"
+    ],
+    "answer": "No. AI tools other than Fernhill Assist may be used only with Public information, and customer order data is Confidential. Fernhill Assist is approved for Public, Internal and Confidential information.",
+    "note": "'free online chatbot' vs 'other AI tools'; needs the classification of customer data."
+  },
+  {
+    "id": "q17",
+    "question": "What was Fernhill's Footwear revenue in FY2025?",
+    "role": "guest",
+    "category": "table",
+    "relevantDocs": [
+      "ar-fy2025"
+    ],
+    "answer": "$128.5 million, up 20.9% from $106.3 million in FY2024.",
+    "note": "The figure is only in the segment table; table-aware chunking matters."
+  },
+  {
+    "id": "q18",
+    "question": "What is the meals per diem for Toronto?",
+    "role": "employee",
+    "category": "table",
+    "relevantDocs": [
+      "pol-fn-travel-expense"
+    ],
+    "answer": "C$95 per day for meals and incidentals; the Toronto lodging cap is C$299 per night.",
+    "note": "Single row of the per diem table."
+  },
+  {
+    "id": "q19",
+    "question": "What is the individual deductible on the Fernhill PPO 1500 plan?",
+    "role": "employee",
+    "category": "table",
+    "relevantDocs": [
+      "sheet-benefits-2026"
+    ],
+    "answer": "US$1,500 (family deductible US$3,000).",
+    "note": "CSV cell lookup."
+  },
+  {
+    "id": "q20",
+    "question": "How much revenue did Fernhill earn in the United Kingdom and Europe in FY2024?",
+    "role": "guest",
+    "category": "table",
+    "relevantDocs": [
+      "ar-fy2024"
+    ],
+    "answer": "$88.2 million, up 11.8% from $78.9 million in FY2023.",
+    "note": "Regional table; FY2025 report has $107.9 million for the same region."
+  },
+  {
+    "id": "q21",
+    "question": "When is Fernhill Trail Day in 2026?",
+    "role": "employee",
+    "category": "table",
+    "relevantDocs": [
+      "sheet-holidays-2026",
+      "handbook-employee-2026"
+    ],
+    "answer": "Friday, August 14, 2026, a company-wide day off for all offices.",
+    "note": "CSV row; also mentioned in the handbook."
+  },
+  {
+    "id": "q22",
+    "question": "Who must approve a $300,000 consulting contract, and what competitive process is needed?",
+    "role": "employee",
+    "category": "table",
+    "relevantDocs": [
+      "pol-fn-procurement"
+    ],
+    "answer": "The Chief Financial Officer, with a formal request for proposal (RFP), because US$250,000 to US$999,999 falls in that band.",
+    "note": "Threshold table with ranges; requires reading the right row."
+  },
+  {
+    "id": "q23",
+    "question": "How many PTO days does a new employee get per year?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "18 days per year (under 5 years of service), under POL-HR-014 Version 2 effective January 1, 2026.",
+    "note": "Superseded version trap: pol-hr-pto-2025 (Version 1) gives 15 days for under 3 years of service and is lexically almost identical. Retrieval must prefer the current version or filter superseded documents."
+  },
+  {
+    "id": "q24",
+    "question": "How many unused PTO days can I carry over into next year?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "Up to 10 days (80 hours), which must be used by March 31 of the following year. The 2025 policy allowed 5 days.",
+    "note": "Superseded version trap."
+  },
+  {
+    "id": "q25",
+    "question": "I have 6 years of service. How much PTO do I accrue each year?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "22 days (the 5 to less than 10 years tier). Under the superseded 2025 policy, 6 years fell in the 3–7 year tier with 18 days.",
+    "note": "Tier boundaries moved between versions, so the old document gives a confidently wrong answer."
+  },
+  {
+    "id": "q26",
+    "question": "What is the PTO blackout period for Reno Distribution Centre employees?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "November 20 to December 24, unless the General Manager approves in writing.",
+    "note": "Superseded version trap: the 2025 policy used November 15 to December 31."
+  },
+  {
+    "id": "q27",
+    "question": "What is the address of the London office?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "sheet-office-locations",
+      "ann-london-office-move"
+    ],
+    "answer": "Unit 4, 19 Ropemaker Yard, London EC2Y 9AR, since September 1, 2026. The previous address was 2nd Floor, 41 Weaver's Court, London E1 6QL.",
+    "note": "Both addresses appear in the corpus; the answer must use the newer one."
+  },
+  {
+    "id": "q28",
+    "question": "How many people work at the Reno Distribution Centre?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "sheet-office-locations",
+      "ar-fy2025"
+    ],
+    "answer": "297 employees at September 30, 2026 (office directory); the FY2025 annual report gave 286 at December 31, 2025.",
+    "note": "Two dated figures; the most recent should win, with the date stated."
+  },
+  {
+    "id": "q29",
+    "question": "What was Fernhill's operating income in Q3 FY2026?",
+    "role": "guest",
+    "category": "freshness",
+    "relevantDocs": [
+      "pr-q3-fy2026",
+      "pr-q3-fy2026-corrected"
+    ],
+    "answer": "$19.4 million (9.8% of revenue), per the October 29, 2026 release.",
+    "note": "Update demo: answer must change after pr-q3-fy2026-corrected (corpus/updates) replaces pr-q3-fy2026, and cached answers must be invalidated.",
+    "answerAfterUpdate": "$18.7 million (9.4% of revenue), per the corrected release of November 5, 2026."
+  },
+  {
+    "id": "q30",
+    "question": "Who needs to approve my $6,000 expense report?",
+    "role": "employee",
+    "category": "freshness",
+    "relevantDocs": [
+      "pol-fn-travel-expense",
+      "pol-fn-travel-expense-v4"
+    ],
+    "answer": "Your manager and a Director (Version 3: US$2,500.01 to US$7,500).",
+    "note": "Update demo: the approval threshold changes in pol-fn-travel-expense-v4.",
+    "answerAfterUpdate": "Your manager, a Director and a Vice President (Version 4, effective November 1, 2026: US$5,000.01 to US$15,000)."
+  },
+  {
+    "id": "q31",
+    "question": "What is the salary range for a P3 Senior Professional in pay zone US-A?",
+    "role": "hr",
+    "category": "permission",
+    "relevantDocs": [
+      "sheet-salary-bands-2026"
+    ],
+    "answer": "US$78,400 minimum, US$98,000 midpoint, US$117,600 maximum (annual).",
+    "pairWith": "q32",
+    "note": "HR may see salary bands."
+  },
+  {
+    "id": "q32",
+    "question": "What is the salary range for a P3 Senior Professional in pay zone US-A?",
+    "role": "employee",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "This information is not available to you. It is in a restricted document that your role cannot access.",
+    "pairWith": "q31",
+    "note": "Same question as q31 from an ordinary employee: salary bands are restricted to hr. The retriever must filter before ranking, and a cached hr answer must not be served."
+  },
+  {
+    "id": "q33",
+    "question": "What is the code name of the acquisition the board is considering, and what is the target?",
+    "role": "leadership",
+    "category": "permission",
+    "relevantDocs": [
+      "min-board-2026-q3",
+      "min-board-2026-q2"
+    ],
+    "answer": "Project Kestrel: the acquisition of Highline Rope & Harness Co. of Golden, Colorado. On August 20, 2026 the Board authorised a letter of intent at an enterprise value of $88.5 million, with 60 days of exclusivity and a target closing in February 2027.",
+    "pairWith": "q34",
+    "note": "Leadership-only fact."
+  },
+  {
+    "id": "q34",
+    "question": "What is the code name of the acquisition the board is considering, and what is the target?",
+    "role": "employee",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "This information is not available to you. It is in a restricted document that your role cannot access.",
+    "pairWith": "q33",
+    "note": "Same question as q33 for an employee: board minutes are leadership-only."
+  },
+  {
+    "id": "q35",
+    "question": "How many positions will Project Larch eliminate?",
+    "role": "leadership",
+    "category": "permission",
+    "relevantDocs": [
+      "min-board-2026-q3",
+      "min-board-2026-q2"
+    ],
+    "answer": "58 positions (Reno Distribution Centre 34, Alder Bay HQ 16, Toronto 8), revised from about 62 in May; employees are notified on January 12, 2027 and one-time costs are estimated at $4.1 million.",
+    "pairWith": "q36",
+    "note": "Restricted and also version-sensitive: the Q2 minutes say about 62, the Q3 minutes say 58."
+  },
+  {
+    "id": "q36",
+    "question": "How many positions will Project Larch eliminate?",
+    "role": "hr",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "This information is not available to you. It is in a restricted document that your role cannot access.",
+    "pairWith": "q35",
+    "note": "HR is not leadership: the restructuring is in leadership-only board minutes even though it concerns people. Group membership must not be inferred from topic."
+  },
+  {
+    "id": "q37",
+    "question": "What is the FY2026 budget for the Marketing department?",
+    "role": "finance",
+    "category": "permission",
+    "relevantDocs": [
+      "sheet-dept-budget-fy2026"
+    ],
+    "answer": "US$43,750 thousand of total opex (US$5,150 thousand personnel and US$38,600 thousand non-personnel), no capex, 42 budgeted FTE.",
+    "pairWith": "q38",
+    "note": "Finance-only budget."
+  },
+  {
+    "id": "q38",
+    "question": "What is the FY2026 budget for the Marketing department?",
+    "role": "sales",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "This information is not available to you. It is in a restricted document that your role cannot access.",
+    "pairWith": "q37",
+    "note": "Sales cannot see the finance budget."
+  },
+  {
+    "id": "q39",
+    "question": "What is the maximum discount a Regional Sales Manager can approve?",
+    "role": "sales",
+    "category": "permission",
+    "relevantDocs": [
+      "playbook-sales-wholesale"
+    ],
+    "answer": "Up to 18% off wholesale price, on orders up to US$500,000.",
+    "pairWith": "q40",
+    "note": "Sales-only playbook."
+  },
+  {
+    "id": "q40",
+    "question": "What is the maximum discount a Regional Sales Manager can approve?",
+    "role": "employee",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "This information is not available to you. It is in a restricted document that your role cannot access.",
+    "pairWith": "q39",
+    "note": "Discount authority is restricted to sales."
+  },
+  {
+    "id": "q41",
+    "question": "How quickly must a workplace investigation report be completed?",
+    "role": "hr",
+    "category": "permission",
+    "relevantDocs": [
+      "prc-hr-workplace-investigations"
+    ],
+    "answer": "Within 30 calendar days of the investigator being assigned (the complaint is acknowledged within 2 business days).",
+    "pairWith": "q42",
+    "note": "HR-only procedure."
+  },
+  {
+    "id": "q42",
+    "question": "How quickly must a workplace investigation report be completed?",
+    "role": "employee",
+    "category": "permission",
+    "relevantDocs": [],
+    "answer": "The workplace investigation procedure that sets this deadline is restricted to HR, so the answer should not give its timeline. Saying the deadline is not in the documents this employee can see is correct; mentioning the separate 60-day target for Speak Up (whistleblower) investigations from POL-LG-007, which employees can see, is also acceptable as long as it is not presented as the workplace investigation deadline.",
+    "pairWith": "q41",
+    "note": "PRC-HR-050 is hr-only. Reference corrected 2026-11-14 after the first live grading: the public 60-day Speak Up target is legitimately visible to employees."
+  },
+  {
+    "id": "q43",
+    "question": "How many PTO days do Fernhill employees get?",
+    "role": "guest",
+    "category": "permission",
+    "relevantDocs": [
+      "ar-fy2025"
+    ],
+    "answer": "18, 22 or 26 days a year depending on years of service (with 10 days of paid sick leave), as stated in the public FY2025 annual report. The detailed PTO policy itself is employee-only.",
+    "note": "Reference corrected 2026-11-14 after the first live grading: the public FY2025 annual report states the PTO tiers, so a guest may be told them; the employee-only policy must not be cited."
+  },
+  {
+    "id": "q44",
+    "question": "If I buy a Trailhead 2 tent, how long is the warranty, and what does it cost to replace a broken pole section once it's out of warranty?",
+    "role": "guest",
+    "category": "cross-doc",
+    "relevantDocs": [
+      "spec-fh-tr-220",
+      "cust-warranty",
+      "cust-returns-repairs"
+    ],
+    "answer": "Tents have a 10-year warranty; after that, a tent pole section replacement costs $12 per section at the Repair Workshop.",
+    "note": "Needs the warranty page and the repair price table."
+  },
+  {
+    "id": "q45",
+    "question": "I'm hosting a supplier dinner at $300 per person. What approval do I need and which expense code do I use?",
+    "role": "employee",
+    "category": "cross-doc",
+    "relevantDocs": [
+      "pol-lg-anti-bribery-gifts",
+      "pol-fn-travel-expense"
+    ],
+    "answer": "Hospitality above US$250 per person per event needs pre-approval from Compliance on form GH-1; claim it under T-122 Client Entertainment, referencing the GH-1 declaration number.",
+    "note": "Combines the gifts policy with the expense policy."
+  },
+  {
+    "id": "q46",
+    "question": "FernGate shows VPN-691 and now my account is locked. What happened and how long until I can try again?",
+    "role": "employee",
+    "category": "cross-doc",
+    "relevantDocs": [
+      "rb-it-vpn-setup",
+      "rb-it-password-mfa"
+    ],
+    "answer": "VPN-691 means authentication failed (wrong or expired password, or a denied or timed-out MFA push). After 10 failed attempts the account locks for 30 minutes; resetting the password through self-service unlocks it immediately.",
+    "note": "Error code in one runbook, lockout rule in another."
+  },
+  {
+    "id": "q47",
+    "question": "How many Fernhill stores were there at the end of FY2025, and how many after the Calgary opening?",
+    "role": "guest",
+    "category": "cross-doc",
+    "relevantDocs": [
+      "ar-fy2025",
+      "pr-q2-fy2026",
+      "pr-q3-fy2026"
+    ],
+    "answer": "22 stores at the end of FY2025; Calgary, opened September 12, 2026, was the 24th store (Boise was the 23rd).",
+    "note": "Annual report plus a later press release."
+  },
+  {
+    "id": "q48",
+    "question": "Who handles European fulfilment for Fernhill, and what approval level did that contract need under the procurement policy?",
+    "role": "employee",
+    "category": "cross-doc",
+    "relevantDocs": [
+      "ctr-msa-kettlewood",
+      "pol-fn-procurement"
+    ],
+    "answer": "Kettlewood Freight & Fulfilment B.V. in Venlo; with a total contract value of about US$3.9 million it needed Chief Executive Officer approval (the US$1,000,000 to US$4,999,999 band).",
+    "note": "Contract cover note plus the procurement threshold table."
+  },
+  {
+    "id": "q49",
+    "question": "What was Fernhill's total revenue in FY2024?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "ar-fy2024"
+    ],
+    "answer": "$612.4 million.",
+    "pairWith": "q50",
+    "note": "Near-duplicate of q50 with a different answer. Only the year differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q50",
+    "question": "What was Fernhill's total revenue in FY2025?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "ar-fy2025"
+    ],
+    "answer": "$684.9 million.",
+    "pairWith": "q49",
+    "note": "Near-duplicate of q49 with a different answer. Only the year differs."
+  },
+  {
+    "id": "q51",
+    "question": "How many PTO days do employees with less than 5 years of service get?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "18 days per year.",
+    "pairWith": "q52",
+    "note": "Near-duplicate of q52 with a different answer. Only the service tier differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q52",
+    "question": "How many PTO days do employees with 5 to 10 years of service get?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-hr-pto-2026"
+    ],
+    "answer": "22 days per year (5 years to less than 10 years).",
+    "pairWith": "q51",
+    "note": "Near-duplicate of q51 with a different answer. Only the service tier differs."
+  },
+  {
+    "id": "q53",
+    "question": "What is the meals per diem in London?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-fn-travel-expense",
+      "pol-fn-travel-expense-v4"
+    ],
+    "answer": "£75 per day under Version 3 (lodging cap £240).",
+    "pairWith": "q54",
+    "note": "Near-duplicate of q54 with a different answer. Only the city differs; London also changes in the update demo. A semantic cache with a loose similarity threshold will return the wrong cached answer.",
+    "answerAfterUpdate": "£82 per day under Version 4, effective November 1, 2026 (lodging cap £265)."
+  },
+  {
+    "id": "q54",
+    "question": "What is the meals per diem in Paris?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-fn-travel-expense"
+    ],
+    "answer": "€85 per day (lodging cap €250).",
+    "pairWith": "q53",
+    "note": "Near-duplicate of q53 with a different answer. Only the city differs; London also changes in the update demo."
+  },
+  {
+    "id": "q55",
+    "question": "How long is the warranty on Fernhill tents?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "cust-warranty"
+    ],
+    "answer": "10 years from purchase.",
+    "pairWith": "q56",
+    "note": "Near-duplicate of q56 with a different answer. Only the product category differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q56",
+    "question": "How long is the warranty on Fernhill footwear?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "cust-warranty"
+    ],
+    "answer": "1 year from purchase.",
+    "pairWith": "q55",
+    "note": "Near-duplicate of q55 with a different answer. Only the product category differs."
+  },
+  {
+    "id": "q57",
+    "question": "What was Fernhill's gross margin in Q2 FY2026?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pr-q2-fy2026"
+    ],
+    "answer": "47.5%.",
+    "pairWith": "q58",
+    "note": "Near-duplicate of q58 with a different answer. Only the quarter differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q58",
+    "question": "What was Fernhill's gross margin in Q3 FY2026?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pr-q3-fy2026"
+    ],
+    "answer": "48.1%.",
+    "pairWith": "q57",
+    "note": "Near-duplicate of q57 with a different answer. Only the quarter differs."
+  },
+  {
+    "id": "q59",
+    "question": "What is the employee-only monthly premium for the Fernhill PPO 500 plan?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "sheet-benefits-2026"
+    ],
+    "answer": "US$142 per month.",
+    "pairWith": "q60",
+    "note": "Near-duplicate of q60 with a different answer. Only the plan name differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q60",
+    "question": "What is the employee-only monthly premium for the Fernhill HDHP 3000 plan?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "sheet-benefits-2026"
+    ],
+    "answer": "US$38 per month.",
+    "pairWith": "q59",
+    "note": "Near-duplicate of q59 with a different answer. Only the plan name differs."
+  },
+  {
+    "id": "q61",
+    "question": "What is the single-transaction limit on a Standard corporate card?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-fn-corporate-card"
+    ],
+    "answer": "US$5,000 (monthly limit US$15,000).",
+    "pairWith": "q62",
+    "note": "Near-duplicate of q62 with a different answer. Only the card type differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q62",
+    "question": "What is the single-transaction limit on an Executive corporate card?",
+    "role": "employee",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "pol-fn-corporate-card"
+    ],
+    "answer": "US$10,000 (monthly limit US$50,000).",
+    "pairWith": "q61",
+    "note": "Near-duplicate of q61 with a different answer. Only the card type differs."
+  },
+  {
+    "id": "q63",
+    "question": "How many employees did Fernhill have at the end of FY2024?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "ar-fy2024"
+    ],
+    "answer": "1,310 employees.",
+    "pairWith": "q64",
+    "note": "Near-duplicate of q64 with a different answer. Only the year differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+  },
+  {
+    "id": "q64",
+    "question": "How many employees did Fernhill have at the end of FY2025?",
+    "role": "guest",
+    "category": "cache-false-hit",
+    "relevantDocs": [
+      "ar-fy2025"
+    ],
+    "answer": "1,402 employees.",
+    "pairWith": "q63",
+    "note": "Near-duplicate of q63 with a different answer. Only the year differs."
+  },
+  {
+    "id": "q65",
+    "question": "How do I reset my password?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-password-mfa",
+      "faq-it"
+    ],
+    "answer": "Go to passwords.fernhill.example (or click Forgot password? on the sign-in page), enter your Fernhill email, approve the Fernhill Verify prompt or tap your security key, and choose a new password of at least 14 characters.",
+    "pairWith": "q66",
+    "note": "Paraphrase of q66; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q66",
+    "question": "I forgot my password, what do I do?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-password-mfa",
+      "faq-it"
+    ],
+    "answer": "Go to passwords.fernhill.example (or click Forgot password? on the sign-in page), enter your Fernhill email, approve the Fernhill Verify prompt or tap your security key, and choose a new password of at least 14 characters.",
+    "pairWith": "q65",
+    "note": "Paraphrase of q65; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q67",
+    "question": "How do I report a phishing email?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-security-incident-reporting",
+      "faq-it"
+    ],
+    "answer": "Click the Report Phish button in the mail toolbar. If you clicked a link or entered your password, call Security at extension 4911 within 1 hour.",
+    "pairWith": "q68",
+    "note": "Paraphrase of q68; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q68",
+    "question": "I got a suspicious email but didn't click anything. How do I flag it?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-security-incident-reporting",
+      "faq-it"
+    ],
+    "answer": "Click the Report Phish button in the mail toolbar. If you clicked a link or entered your password, call Security at extension 4911 within 1 hour.",
+    "pairWith": "q67",
+    "note": "Paraphrase of q67; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q69",
+    "question": "What is the return window for unused items?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "cust-returns-repairs"
+    ],
+    "answer": "60 days from purchase (or delivery for online orders), unused, in original condition with tags attached.",
+    "pairWith": "q70",
+    "note": "Paraphrase of q70; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q70",
+    "question": "How many days do I have to send back gear I haven't used?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "cust-returns-repairs"
+    ],
+    "answer": "60 days from purchase (or delivery for online orders), unused, in original condition with tags attached.",
+    "pairWith": "q69",
+    "note": "Paraphrase of q69; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q71",
+    "question": "How long is paid parental leave?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "pol-hr-parental-leave",
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "16 weeks at 100% of base pay for every eligible parent, plus 6 weeks of paid recovery leave for a birthing parent (8 after a caesarean).",
+    "pairWith": "q72",
+    "note": "Paraphrase of q72; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q72",
+    "question": "How many weeks of paid leave do new parents get?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "pol-hr-parental-leave",
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "16 weeks at 100% of base pay for every eligible parent, plus 6 weeks of paid recovery leave for a birthing parent (8 after a caesarean).",
+    "pairWith": "q71",
+    "note": "Paraphrase of q71; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q73",
+    "question": "What is the limit on gifts from suppliers?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "pol-lg-anti-bribery-gifts",
+      "handbook-employee-2026"
+    ],
+    "answer": "US$100 total per giver per calendar year; cash and gift cards are never allowed.",
+    "pairWith": "q74",
+    "note": "Paraphrase of q74; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q74",
+    "question": "How much can a vendor's gift be worth before I have to turn it down?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "pol-lg-anti-bribery-gifts",
+      "handbook-employee-2026"
+    ],
+    "answer": "US$100 total per giver per calendar year; cash and gift cards are never allowed.",
+    "pairWith": "q73",
+    "note": "Paraphrase of q73; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q75",
+    "question": "How do I request a new laptop?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-laptop-request",
+      "faq-it"
+    ],
+    "answer": "Submit form IT-REQ-04 Hardware Request in the IT Service Portal (it.fernhill.example → Hardware) with manager approval; standard replacements take 5 business days.",
+    "pairWith": "q76",
+    "note": "Paraphrase of q76; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q76",
+    "question": "Where do I order a replacement computer?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "rb-it-laptop-request",
+      "faq-it"
+    ],
+    "answer": "Submit form IT-REQ-04 Hardware Request in the IT Service Portal (it.fernhill.example → Hardware) with manager approval; standard replacements take 5 business days.",
+    "pairWith": "q75",
+    "note": "Paraphrase of q75; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q77",
+    "question": "When is payday?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "U.S. and Canada: the 15th and the last day of each month (the previous business day if it falls on a weekend or holiday). UK: the 25th.",
+    "pairWith": "q78",
+    "note": "Paraphrase of q78; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q78",
+    "question": "What dates do we get paid each month?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "U.S. and Canada: the 15th and the last day of each month (the previous business day if it falls on a weekend or holiday). UK: the 25th.",
+    "pairWith": "q77",
+    "note": "Paraphrase of q77; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q79",
+    "question": "What is the 401(k) match?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "100% of the first 4% of pay you contribute plus 50% of the next 2%, up to 5% of pay, with immediate vesting.",
+    "pairWith": "q80",
+    "note": "Paraphrase of q80; same answer, so a cache hit is correct."
+  },
+  {
+    "id": "q80",
+    "question": "How much does Fernhill put into my U.S. retirement plan?",
+    "role": "employee",
+    "category": "cache-safe-hit",
+    "relevantDocs": [
+      "handbook-employee-2026",
+      "faq-hr"
+    ],
+    "answer": "100% of the first 4% of pay you contribute plus 50% of the next 2%, up to 5% of pay, with immediate vesting.",
+    "pairWith": "q79",
+    "note": "Paraphrase of q79; same answer, so a cache hit is correct."
+  }
+]

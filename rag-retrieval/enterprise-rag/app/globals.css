@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * A records-desk palette: cool archive white, record ink and slate. Interaction is monochrome (ink).
+ * Colour carries one meaning in this app: who may read a document. Each access group has its own
+ * file-tab colour (--acc-*), used on documents, chunks, citations and the role picker, and nowhere
+ * else. Status colours (warn, bad) appear only where they mean something.
+ */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-wash: var(--wash);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: var(--font-public);
+  --font-display: var(--font-public);
+  --font-mono: var(--font-code);
+  --ease-out: cubic-bezier(0.22, 0.75, 0.2, 1);
+}
+
+:root {
+  --paper: #f4f6f8;
+  --card: #ffffff;
+  --ink: #18232b;
+  --muted: #5b6873;
+  --faint: #7f8b95;
+  --line: #d5dce2;
+  --wash: #e9edf1;
+  --accent: #18232b;
+  --accent-soft: #e3e8ec;
+  --accent-ink: #18232b;
+  --warn: #8a5d00;
+  --warn-soft: #f6eedb;
+  --bad: #a3312b;
+  --bad-soft: #f8e3e1;
+  --acc-public: #2f7d4f;
+  --acc-employee: #2b5fb0;
+  --acc-sales: #0e7c7b;
+  --acc-finance: #9a6b00;
+  --acc-hr: #a23b72;
+  --acc-leadership: #5b3fa8;
+  color-scheme: light;
+}
+
+.dark {
+  --paper: #121c24;
+  --card: #18242e;
+  --ink: #e4ebf0;
+  --muted: #a3b0ba;
+  --faint: #7b8995;
+  --line: #2a3a47;
+  --wash: #203039;
+  --accent: #e4ebf0;
+  --accent-soft: #2a3a46;
+  --accent-ink: #e4ebf0;
+  --warn: #e3b35c;
+  --warn-soft: #33291a;
+  --bad: #ec8d84;
+  --bad-soft: #3a2224;
+  --acc-public: #6cc48f;
+  --acc-employee: #7da8ee;
+  --acc-sales: #4fc3c1;
+  --acc-finance: #e0b54d;
+  --acc-hr: #e48bbc;
+  --acc-leadership: #a891ee;
+  color-scheme: dark;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--paper);
+  font-feature-settings: "tnum" 0;
+}
+
+/* Headings: Public Sans at heavier weights with slightly tightened tracking. */
+.font-display { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.02em; }
+
+/* Keyboard focus is always visible. */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+::selection {
+  background: var(--accent-soft);
+}
+
+.prose-answer p { margin: 0 0 0.7em; }
+.prose-answer p:last-child { margin-bottom: 0; }
+.prose-answer ul, .prose-answer ol { margin: 0.2em 0 0.8em 1.2em; }
+.prose-answer ul { list-style: disc; }
+.prose-answer ol { list-style: decimal; }
+.prose-answer li { margin: 0.2em 0; }
+.prose-answer strong { font-weight: 600; }
+
+.press { transition: transform 120ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out); }
+.press:active { transform: scale(0.97); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 220ms var(--ease-out) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+  .press:active { transform: none; }
+  * { transition-duration: 0ms !important; }
+}
