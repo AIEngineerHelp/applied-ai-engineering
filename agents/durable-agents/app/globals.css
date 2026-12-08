@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Editorial palette: warm paper, ink, greys and one muted forest-green accent.
+ * Status colours appear only where they carry meaning (cache hit, warning, leak).
+ */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-wash: var(--wash);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+  --ease-out: cubic-bezier(0.22, 0.75, 0.2, 1);
+}
+
+:root {
+  --paper: #f7f5f0;
+  --card: #fffdf9;
+  --ink: #1c1b18;
+  --muted: #625e56;
+  --faint: #8c877d;
+  --line: #e3ded3;
+  --wash: #efebe3;
+  --accent: #2f5d50;
+  --accent-soft: #e3ece7;
+  --accent-ink: #234a3f;
+  --warn: #8a5a0b;
+  --warn-soft: #f6ecd8;
+  --bad: #a1352a;
+  --bad-soft: #f7e4df;
+  color-scheme: light;
+}
+
+.dark {
+  --paper: #131311;
+  --card: #1b1a17;
+  --ink: #ece8df;
+  --muted: #aaa498;
+  --faint: #7d786e;
+  --line: #2f2d28;
+  --wash: #23221e;
+  --accent: #8dbfa8;
+  --accent-soft: #1e2b26;
+  --accent-ink: #a9d3c0;
+  --warn: #e0b263;
+  --warn-soft: #2d2517;
+  --bad: #e58c7e;
+  --bad-soft: #2f1d1a;
+  color-scheme: dark;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--paper);
+  font-feature-settings: "cv11", "ss01";
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+.prose-answer p { margin: 0 0 0.7em; }
+.prose-answer p:last-child { margin-bottom: 0; }
+.prose-answer ul, .prose-answer ol { margin: 0.2em 0 0.8em 1.2em; }
+.prose-answer ul { list-style: disc; }
+.prose-answer ol { list-style: decimal; }
+.prose-answer li { margin: 0.2em 0; }
+.prose-answer strong { font-weight: 600; }
+
+.press { transition: transform 120ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out); }
+.press:active { transform: scale(0.97); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 220ms var(--ease-out) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+  .press:active { transform: none; }
+  * { transition-duration: 0ms !important; }
+}
+
+/* Durable agents additions */
+.code-block { font-family: var(--font-mono), ui-monospace, monospace; font-size: 12.5px; line-height: 1.6; white-space: pre; overflow-x: auto; }
+.bar { height: 6px; border-radius: 3px; background: var(--accent); transition: width 400ms var(--ease-out); }
+.bar-track { height: 6px; border-radius: 3px; background: var(--wash); overflow: hidden; }
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* The running step's marker breathes; nothing else moves. */
+@keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.breathe { animation: breathe 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .breathe { animation: none; } }

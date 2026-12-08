@@ -1,0 +1,13 @@
+{
+  "currency": "USD",
+  "refundWindowDays": 30,
+  "changedMindWindowDays": 14,
+  "approvalThresholdCents": 20000,
+  "reasons": {
+    "damaged": "refund",
+    "not_delivered": "refund",
+    "wrong_item": "refund",
+    "changed_mind": "refund_within_changed_mind_window",
+    "other": "human"
+  }
+}
