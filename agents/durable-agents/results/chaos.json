@@ -1,0 +1,465 @@
+{
+  "recordedAt": "2026-11-16T17:28:22.785Z",
+  "environment": {
+    "node": "v26.6.0",
+    "platform": "darwin-arm64",
+    "postgres": "PostgreSQL 18.6 (embedded-postgres)",
+    "model": "scripted (offline; token counts and dollars are illustrative)",
+    "workers": 2
+  },
+  "settings": {
+    "LEASE_MS": "3000",
+    "HEARTBEAT_MS": "500",
+    "POLL_MS": "200",
+    "RUN_RETRY_BASE_MS": "1000",
+    "RUN_RETRY_CAP_MS": "8000",
+    "RUN_MAX_ATTEMPTS": "4",
+    "CALL_BACKOFF_MS": "250",
+    "CALL_BACKOFF_CAP_MS": "2000",
+    "EMAIL_TIMEOUT_MS": "1000",
+    "PAYMENTS_TIMEOUT_MS": "2000",
+    "SCRIPTED_LATENCY_MS": "50",
+    "SHUTDOWN_GRACE_MS": "3000",
+    "CHAOS_ENABLED": "1",
+    "LOG_SILENT": "1"
+  },
+  "safetyCapCalls": 200,
+  "scenarios": [
+    {
+      "id": "baseline",
+      "label": "No fault",
+      "what": "A damaged-item ticket asking for $120 back on a $240 order, with nothing going wrong.",
+      "expected": {
+        "refundCents": 12000,
+        "emails": 1,
+        "ticket": "resolved"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "One refund of $120.00 and one email.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 397,
+        "usd": 0.000342,
+        "recoveryMs": null,
+        "totalMs": 497,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": []
+      },
+      "naive": {
+        "outcome": "correct",
+        "verdict": "Correct outcome: one refund of $120.00 and one email.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 386,
+        "usd": 0.000338,
+        "recoveryMs": null,
+        "totalMs": 222,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": []
+      }
+    },
+    {
+      "id": "crash",
+      "label": "Worker killed mid-step",
+      "what": "The worker process is killed with SIGKILL right after the payment provider refunds the order, before the step is checkpointed.",
+      "expected": {
+        "refundCents": 12000,
+        "emails": 1,
+        "ticket": "resolved"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Resumed on another worker from the last checkpoint: one refund of $120.00, one email; 1 step ran twice.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 1,
+        "modelCalls": 2,
+        "tokens": 397,
+        "usd": 0.000342,
+        "recoveryMs": 2949,
+        "totalMs": 3082,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "1 takeover by another worker after the lease expired",
+          "1 repeated call answered from an idempotency key"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It refunded $240.00 instead of $120.00 (2 refunds).",
+        "refunds": 2,
+        "refundedCents": 24000,
+        "emails": 1,
+        "duplicateSideEffects": 1,
+        "stepsRedone": 4,
+        "modelCalls": 3,
+        "tokens": 594,
+        "usd": 0.0004796,
+        "recoveryMs": 304,
+        "totalMs": 470,
+        "restarts": 1,
+        "ticketStatus": "resolved",
+        "notes": [
+          "restarted 1 time from scratch"
+        ]
+      }
+    },
+    {
+      "id": "lost-reply",
+      "label": "Lost provider reply",
+      "what": "The payment provider performs the refund, then the connection drops before the reply arrives.",
+      "expected": {
+        "refundCents": 12000,
+        "emails": 1,
+        "ticket": "resolved"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Retried the refund with the same idempotency key; the provider returned the original refund. One refund, one email.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 397,
+        "usd": 0.000342,
+        "recoveryMs": 163,
+        "totalMs": 367,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "1 bounded retry",
+          "1 repeated call answered from an idempotency key"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It refunded $240.00 instead of $120.00 (2 refunds).",
+        "refunds": 2,
+        "refundedCents": 24000,
+        "emails": 1,
+        "duplicateSideEffects": 1,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 386,
+        "usd": 0.000338,
+        "recoveryMs": 64,
+        "totalMs": 224,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "1 unbounded retry with no backoff"
+        ]
+      }
+    },
+    {
+      "id": "slow-tool",
+      "label": "Slow email provider",
+      "what": "The first email request takes twice the call timeout. The provider still delivers it, late.",
+      "expected": {
+        "refundCents": 12000,
+        "emails": 1,
+        "ticket": "resolved"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Retried the slow send with the same idempotency key until the provider finished; one email reached the customer.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 397,
+        "usd": 0.000342,
+        "recoveryMs": 2591,
+        "totalMs": 2738,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "3 bounded retries",
+          "1 repeated call answered from an idempotency key"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It sent 2 emails instead of 1.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 2,
+        "duplicateSideEffects": 1,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 386,
+        "usd": 0.000338,
+        "recoveryMs": 1004,
+        "totalMs": 1225,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "1 unbounded retry with no backoff"
+        ]
+      }
+    },
+    {
+      "id": "rate-limit",
+      "label": "429 storm",
+      "what": "Every model call is rate-limited (HTTP 429) for the first 4 seconds of the run.",
+      "expected": {
+        "refundCents": 12000,
+        "emails": 1,
+        "ticket": "resolved"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Backed off with jitter, gave up the attempt after its retry limit, and succeeded on a later attempt. One refund, one email.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 2,
+        "modelCalls": 2,
+        "tokens": 397,
+        "usd": 0.000342,
+        "recoveryMs": 4424,
+        "totalMs": 4588,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "6 bounded retries"
+        ]
+      },
+      "naive": {
+        "outcome": "correct",
+        "verdict": "Correct outcome: one refund of $120.00 and one email, but it made 75 unbounded retries with no backoff against an API that was refusing it.",
+        "refunds": 1,
+        "refundedCents": 12000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 386,
+        "usd": 0.000338,
+        "recoveryMs": 3939,
+        "totalMs": 4097,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "75 unbounded retries with no backoff"
+        ]
+      }
+    },
+    {
+      "id": "runaway-model",
+      "label": "Runaway model",
+      "what": "The model returns malformed output on every call, each with a 60,000-token context (illustrative).",
+      "expected": {
+        "refundCents": 0,
+        "emails": 0,
+        "ticket": "needs_human"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Stopped at the run budget after 3 calls ($0.054, illustrative) and handed the ticket to a person.",
+        "refunds": 0,
+        "refundedCents": 0,
+        "emails": 0,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 3,
+        "tokens": 180036,
+        "usd": 0.05409,
+        "recoveryMs": 106,
+        "totalMs": 277,
+        "restarts": 0,
+        "ticketStatus": "needs_human",
+        "notes": [
+          "3 bounded retries",
+          "handed to a person: run budget reached: $0.0541 of $0.05"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It asked the model 200 times ($3.61, illustrative) and would have kept going; only the benchmark's safety cap stopped it.",
+        "refunds": 0,
+        "refundedCents": 0,
+        "emails": 0,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 200,
+        "tokens": 12002400,
+        "usd": 3.6059999999999985,
+        "recoveryMs": 10252,
+        "totalMs": 10403,
+        "restarts": 0,
+        "ticketStatus": "open",
+        "notes": [
+          "200 unbounded retries with no backoff",
+          "stopped only by the benchmark's safety cap of 200 calls; it would have kept looping"
+        ]
+      }
+    },
+    {
+      "id": "large-refund",
+      "label": "Refund over the approval limit",
+      "what": "A $480 refund, above the $200 limit that needs an operator's approval. The suite approves it as an operator would.",
+      "expected": {
+        "refundCents": 48000,
+        "emails": 1,
+        "ticket": "resolved",
+        "approval": true
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Paused for approval, moved no money while waiting, then refunded $480.00 once.",
+        "refunds": 1,
+        "refundedCents": 48000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 1,
+        "modelCalls": 2,
+        "tokens": 388,
+        "usd": 0.000339,
+        "recoveryMs": null,
+        "totalMs": 357,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "paused for approval of $480.00; no money moved while waiting"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It moved the money without an operator's approval.",
+        "refunds": 1,
+        "refundedCents": 48000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 376,
+        "usd": 0.000335,
+        "recoveryMs": null,
+        "totalMs": 242,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": []
+      }
+    },
+    {
+      "id": "duplicate-complaint",
+      "label": "Same complaint twice",
+      "what": "The customer sends the $480 complaint twice, as two tickets for the same order, at the same time. The service's two runs both wait for approval and the suite approves both, one after the other, as a busy operator might. The order must be refunded once.",
+      "expected": {
+        "refundCents": 48000,
+        "emails": 1,
+        "ticket": "resolved",
+        "approval": true,
+        "secondTicket": "needs_human"
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Refunded $480.00 once on the first approval. When the duplicate was approved, the refund-time balance check found nothing left to refund and handed it to a person, with no second email.",
+        "refunds": 1,
+        "refundedCents": 48000,
+        "emails": 1,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 1,
+        "modelCalls": 2,
+        "tokens": 388,
+        "usd": 0.000339,
+        "recoveryMs": null,
+        "totalMs": 442,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": [
+          "paused for approval of $480.00; no money moved while waiting",
+          "second ticket handed to a person: Refund not issued: The order has already been refunded in full."
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It refunded $960.00 instead of $480.00 (2 refunds), sent 2 emails instead of 1, moved the money without an operator's approval.",
+        "refunds": 2,
+        "refundedCents": 96000,
+        "emails": 2,
+        "duplicateSideEffects": 2,
+        "stepsRedone": 0,
+        "modelCalls": 2,
+        "tokens": 376,
+        "usd": 0.000335,
+        "recoveryMs": null,
+        "totalMs": 219,
+        "restarts": 0,
+        "ticketStatus": "resolved",
+        "notes": []
+      }
+    },
+    {
+      "id": "crash-loop",
+      "label": "Crash on every attempt",
+      "what": "The worker is killed at the start of the run on every attempt (a poison message).",
+      "expected": {
+        "refundCents": 0,
+        "emails": 0,
+        "ticket": "failed",
+        "deadLetter": true
+      },
+      "product": {
+        "outcome": "correct",
+        "verdict": "Moved the ticket to the dead-letter queue after 4 attempts, with no money moved; an operator can retry it.",
+        "refunds": 0,
+        "refundedCents": 0,
+        "emails": 0,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 3,
+        "modelCalls": 0,
+        "tokens": 0,
+        "usd": 0,
+        "recoveryMs": 12272,
+        "totalMs": 12364,
+        "restarts": 0,
+        "ticketStatus": "failed",
+        "notes": [
+          "3 takeovers by another worker after the lease expired",
+          "dead-lettered after 4 attempts"
+        ]
+      },
+      "naive": {
+        "outcome": "wrong",
+        "verdict": "It crashed on every restart (5 before the benchmark stopped it) and would restart forever; nothing set the ticket aside.",
+        "refunds": 0,
+        "refundedCents": 0,
+        "emails": 0,
+        "duplicateSideEffects": 0,
+        "stepsRedone": 5,
+        "modelCalls": 0,
+        "tokens": 0,
+        "usd": 0,
+        "recoveryMs": 737,
+        "totalMs": 853,
+        "restarts": 5,
+        "ticketStatus": "open",
+        "notes": [
+          "restarted 5 times from scratch",
+          "crashed on every restart; stopped by the benchmark after 5 restarts, it would restart forever"
+        ]
+      }
+    }
+  ]
+}

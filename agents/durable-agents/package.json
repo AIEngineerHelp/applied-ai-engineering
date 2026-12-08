@@ -1,0 +1,55 @@
+{
+  "name": "durable-agents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A durable support-operations agent service: refund tickets resolved end to end by a LangGraph agent on a Postgres job queue, with checkpoints, idempotency keys, bounded retries, approvals, budgets, a kill switch, an operator console and a chaos suite",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import=tsx scripts/local.ts --dev",
+    "local": "node --env-file-if-exists=.env --import=tsx scripts/local.ts",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 4335",
+    "worker": "node --env-file-if-exists=.env --import=tsx scripts/worker.ts",
+    "db:local": "node --import=tsx scripts/db-local.ts",
+    "db:migrate": "node --env-file-if-exists=.env --import=tsx scripts/migrate.ts",
+    "check": "tsc --noEmit",
+    "lint": "eslint",
+    "test": "node --import=tsx --test --test-concurrency=1 tests/*.test.ts",
+    "chaos": "node --import=tsx scripts/chaos.ts",
+    "results": "node --import=tsx scripts/chaos.ts --write"
+  },
+  "dependencies": {
+    "@google/genai": "3.3.0",
+    "@langchain/core": "1.4.1",
+    "@langchain/langgraph": "1.7.4",
+    "@langchain/langgraph-checkpoint": "1.2.2",
+    "@langchain/langgraph-checkpoint-postgres": "1.1.3",
+    "clsx": "2.1.1",
+    "lucide-react": "1.73.0",
+    "marked": "18.2.0",
+    "next": "16.4.6",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "resend": "6.38.1",
+    "stripe": "23.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.6",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "embedded-postgres": "18.6.0-beta.19",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "playwright-core": "1.65.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}
