@@ -1,0 +1,55 @@
+{
+  "_note": "Simulated telemetry for the fictional Fernhill Associate app. 'golden' is production before these tickets ship (read by the product planner); 'browser' and 'followUps' are what each feature shows after release (read by the observability agent). Not real data.",
+  "appName": "fernhill-associate",
+  "golden": {
+    "products.search": {
+      "throughputRpm": 1240,
+      "p75Ms": 44,
+      "errorRate": 0.001
+    },
+    "products.get": {
+      "throughputRpm": 610,
+      "p75Ms": 18,
+      "errorRate": 0.0
+    },
+    "stock.get": {
+      "throughputRpm": 980,
+      "p75Ms": 212,
+      "errorRate": 0.002
+    }
+  },
+  "browser": {
+    "FH-101": {
+      "inpP75Ms": 168,
+      "lcpP75Ms": 1900,
+      "clsP75": 0.04,
+      "note": "Quick view used 12,400 times in the first week"
+    },
+    "FH-102": {
+      "inpP75Ms": 96,
+      "lcpP75Ms": 1500,
+      "clsP75": 0.02,
+      "note": "2.4% of hold submissions fail validation: most are emails typed with a trailing space"
+    },
+    "FH-103": {
+      "inpP75Ms": 120,
+      "lcpP75Ms": 1600,
+      "clsP75": 0.01,
+      "note": "Stock lookup p75 is 212 ms; 31% of lookups widen the radius to 500 km"
+    }
+  },
+  "followUps": {
+    "FH-101": {
+      "summary": "Quick view: preload similar products for the first row",
+      "why": "Quick view is used 12,400 times a week; INP p75 is 168 ms, close to the 200 ms threshold on older handhelds."
+    },
+    "FH-102": {
+      "summary": "Holds: trim spaces from customer emails before validating",
+      "why": "2.4% of hold submissions fail validation, mostly emails with a trailing space."
+    },
+    "FH-103": {
+      "summary": "Stock lookup: remember the last search radius per associate",
+      "why": "31% of lookups widen the radius to 500 km, so associates repeat the same change."
+    }
+  }
+}

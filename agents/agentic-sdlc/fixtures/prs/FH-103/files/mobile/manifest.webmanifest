@@ -1,0 +1,21 @@
+{
+  "name": "Fernhill Associate",
+  "short_name": "Associate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#2f5d50",
+  "icons": [
+    {
+      "src": "/img/packs.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Check stock nearby",
+      "url": "/?view=stock"
+    }
+  ]
+}

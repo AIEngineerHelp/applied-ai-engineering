@@ -1,0 +1,9 @@
+[
+  { "id": "FH-101-a11y-alt", "kind": "Missing alt text", "rule": "image-alt", "agent": "accessibility-agent", "file": "public/quickview.js", "description": "The quick view image has no alt attribute." },
+  { "id": "FH-101-a11y-name", "kind": "Missing accessible name", "rule": "button-name", "agent": "accessibility-agent", "file": "public/quickview.js", "description": "The dialog's close button is an icon with no accessible name." },
+  { "id": "FH-101-a11y-focus", "kind": "Modal focus problem", "rule": "dialog-focus", "agent": "accessibility-agent", "file": "public/quickview.js", "description": "The quick view is a plain div: no dialog role, focus stays behind it, Escape does nothing." },
+  { "id": "FH-101-perf-lcp", "kind": "Blocking script (LCP)", "rule": "lcp", "agent": "performance-agent", "file": "public/index.html", "description": "A synchronous 'recently viewed' tag in <head> blocks the first paint for 2.8 s." },
+  { "id": "FH-101-perf-inp", "kind": "Slow interaction (INP)", "rule": "inp", "agent": "performance-agent", "file": "public/quickview.js", "description": "The Quick view click ranks similar products for 350 ms before the dialog can paint." },
+  { "id": "FH-101-perf-cls", "kind": "Layout shift (CLS)", "rule": "cls", "agent": "performance-agent", "file": "public/quickview.js", "description": "The sale banner is inserted after load without reserved space, pushing the results down." },
+  { "id": "FH-101-test-branch", "kind": "Untested branch", "rule": "uncovered-lines", "agent": "qa-testrunner", "file": "src/quickview.ts", "description": "The out-of-stock 'order in' branch has no test." }
+]

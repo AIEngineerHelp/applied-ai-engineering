@@ -1,0 +1,11 @@
+{
+  "name": "fernhill-associate",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Fernhill Outfitters store-associate app: endless-aisle product lookup (fictional sample for the agentic SDLC example)",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings server.ts",
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts"
+  }
+}
