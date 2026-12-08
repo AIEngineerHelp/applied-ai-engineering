@@ -1,0 +1,157 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Fernhill Associate API",
+    "version": "1.5.0"
+  },
+  "paths": {
+    "/api/products": {
+      "get": {
+        "operationId": "searchProducts",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/products/{sku}": {
+      "get": {
+        "operationId": "getProduct",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Product"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/{sku}": {
+      "get": {
+        "operationId": "getStock",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Stock"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "radiusKm",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Product": {
+        "type": "object",
+        "required": [
+          "sku",
+          "name",
+          "category",
+          "price",
+          "colour",
+          "image"
+        ],
+        "properties": {
+          "sku": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "colour": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        }
+      },
+      "ProductList": {
+        "type": "object",
+        "required": [
+          "products"
+        ],
+        "properties": {
+          "products": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Product"
+            }
+          }
+        }
+      },
+      "StoreStock": {
+        "type": "object",
+        "required": [
+          "storeId",
+          "storeName",
+          "quantity",
+          "distanceKm"
+        ],
+        "properties": {
+          "storeId": {
+            "type": "string"
+          },
+          "storeName": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "distanceKm": {
+            "type": "number"
+          }
+        }
+      },
+      "Stock": {
+        "type": "object",
+        "required": [
+          "sku",
+          "stores"
+        ],
+        "properties": {
+          "sku": {
+            "type": "string"
+          },
+          "stores": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StoreStock"
+            }
+          }
+        }
+      }
+    }
+  }
+}

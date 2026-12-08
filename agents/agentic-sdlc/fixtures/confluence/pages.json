@@ -1,0 +1,11 @@
+{
+  "spaces": [{ "id": "ASSOC", "key": "ASSOC", "name": "Store associate app" }],
+  "pages": [
+    {
+      "id": "1001",
+      "spaceId": "ASSOC",
+      "title": "Associate app: design principles",
+      "body": "Associates use the app standing up, often one-handed, on shared handhelds over store Wi-Fi. Every control is at least 44px. Nothing blocks the first screen. Customer data never appears in logs."
+    }
+  ]
+}

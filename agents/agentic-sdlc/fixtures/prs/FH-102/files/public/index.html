@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fernhill Associate</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+    <script type="module" src="/holds.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <span class="brand">Fernhill Associate</span>
+      <span class="store">Kendal store</span>
+    </header>
+    <main>
+      <h1>Find a product</h1>
+      <p class="lede">Search the whole range, check stock in other stores and order it in for the customer.</p>
+      <form id="search" role="search">
+        <label for="q">Product, category or colour</label>
+        <div class="row">
+          <input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. rain jacket" />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <section aria-labelledby="holds-title" class="holds">
+        <h2 id="holds-title">Hold a product for a customer</h2>
+        <form id="hold-form">
+          <label for="hold-sku">SKU</label>
+          <input id="hold-sku" name="sku" required placeholder="FH-101" />
+          <label for="hold-email">Customer email</label>
+          <input id="hold-email" name="customerEmail" type="email" required />
+          <label for="hold-note">Note for the store team</label>
+          <textarea id="hold-note" name="note" rows="2"></textarea>
+          <button type="submit">Place hold</button>
+        </form>
+        <ul id="hold-list" class="hold-list"></ul>
+      </section>
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Products</h2>
+        <ul id="results" class="grid"></ul>
+      </section>
+      <section id="stock" aria-live="polite"></section>
+    </main>
+  </body>
+</html>

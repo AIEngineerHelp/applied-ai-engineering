@@ -1,0 +1,17 @@
+# CI for the sample app. Compare with agent-pack/starter-kit/.github/workflows/ci.yml:
+# this older copy has no coverage gate and no New Relic pre-flight, which the
+# github-repo-template-helper agent reports as gaps.
+name: ci
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test

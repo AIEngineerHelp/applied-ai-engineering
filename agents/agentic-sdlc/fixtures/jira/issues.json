@@ -1,0 +1,64 @@
+[
+  {
+    "key": "FH-101",
+    "summary": "Quick view on product cards",
+    "description": "Associates on the floor want to see a product's details, stock and similar items without leaving the search results. Add a Quick view button to each product card that opens the details in a dialog. Marketing also wants the winter sale banner and their recently viewed tracker on the page.",
+    "acceptanceCriteria": [
+      "When the associate selects Quick view on a product card, show the product name, image, price, total stock across stores and up to three similar products in a dialog",
+      "If the product is out of stock in every store, then show how many days it takes to order it in",
+      "When the associate closes the dialog, return them to the same place in the results",
+      "Show the winter sale banner above the results"
+    ],
+    "priority": "High",
+    "status": "To Do",
+    "reporter": "Priya Natarajan (store experience)",
+    "labels": ["associate-app", "endless-aisle"],
+    "reach": 900,
+    "impact": 2,
+    "confidence": 0.8,
+    "effort": 3,
+    "slug": "quick-view",
+    "prTitle": "feat: quick view on product cards"
+  },
+  {
+    "key": "FH-102",
+    "summary": "Hold a product for a customer, with a note",
+    "description": "Customers often ask us to put an item aside. Let associates place a hold with the customer's email and a free-text note for the store team. Members should get longer holds than guests. Customers may also see the note on their confirmation email? TBD with customer experience.",
+    "acceptanceCriteria": [
+      "When the associate submits a SKU, a customer email and an optional note, create a hold",
+      "When a hold is created, show the customer's holds with their notes",
+      "If the SKU is unknown or the email is invalid, then reject the hold and say why",
+      "Where the customer is a loyalty member, keep the hold for seven days instead of three"
+    ],
+    "priority": "Medium",
+    "status": "To Do",
+    "reporter": "Tom Okafor (Kendal store manager)",
+    "labels": ["associate-app", "holds"],
+    "reach": 400,
+    "impact": 2,
+    "confidence": 0.5,
+    "effort": 5,
+    "slug": "holds-with-notes",
+    "prTitle": "feat: hold a product for a customer with a note"
+  },
+  {
+    "key": "FH-103",
+    "summary": "Stock lookup shows nearby stores first",
+    "description": "When a product is out of stock here, associates need the nearest store that has it. Sort stores by distance and let the associate limit the search radius. Results should load fast on the handhelds. Rename stockLevel to quantity to match the new inventory service.",
+    "acceptanceCriteria": [
+      "When the associate checks stock, list stores nearest first with their distance",
+      "When the associate changes the search radius, show only stores within that distance",
+      "The handheld app shall offer a shortcut to the stock lookup"
+    ],
+    "priority": "High",
+    "status": "To Do",
+    "reporter": "Priya Natarajan (store experience)",
+    "labels": ["associate-app", "endless-aisle", "inventory"],
+    "reach": 900,
+    "impact": 1,
+    "confidence": 0.8,
+    "effort": 2,
+    "slug": "nearby-stock",
+    "prTitle": "feat: stock lookup shows nearby stores first"
+  }
+]
