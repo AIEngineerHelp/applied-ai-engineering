@@ -1,0 +1,37 @@
+office_group,offices,date,day_of_week,holiday,notes
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-01-01,Thursday,New Year's Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-01-19,Monday,Martin Luther King Jr. Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-02-16,Monday,Presidents' Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-05-25,Monday,Memorial Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-06-19,Friday,Juneteenth,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-07-03,Friday,Independence Day (observed),July 4 falls on a Saturday
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-08-14,Friday,Fernhill Trail Day,Company-wide day off
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-09-07,Monday,Labor Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-11-26,Thursday,Thanksgiving Day,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-11-27,Friday,Day after Thanksgiving,Reno Distribution Centre operates with peak-season staffing; scheduled employees receive holiday pay at 1.5x
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-12-24,Thursday,Christmas Eve,
+United States,"Alder Bay HQ; Alder Bay Repair Workshop; Reno Distribution Centre",2026-12-25,Friday,Christmas Day,
+Canada,Toronto Design Studio,2026-01-01,Thursday,New Year's Day,
+Canada,Toronto Design Studio,2026-02-16,Monday,Family Day,
+Canada,Toronto Design Studio,2026-04-03,Friday,Good Friday,
+Canada,Toronto Design Studio,2026-05-18,Monday,Victoria Day,
+Canada,Toronto Design Studio,2026-07-01,Wednesday,Canada Day,
+Canada,Toronto Design Studio,2026-08-03,Monday,Civic Holiday,
+Canada,Toronto Design Studio,2026-08-14,Friday,Fernhill Trail Day,Company-wide day off
+Canada,Toronto Design Studio,2026-09-07,Monday,Labour Day,
+Canada,Toronto Design Studio,2026-09-30,Wednesday,National Day for Truth and Reconciliation,
+Canada,Toronto Design Studio,2026-10-12,Monday,Thanksgiving Day,
+Canada,Toronto Design Studio,2026-12-25,Friday,Christmas Day,
+Canada,Toronto Design Studio,2026-12-28,Monday,Boxing Day (observed),December 26 falls on a Saturday
+United Kingdom,London Office,2026-01-01,Thursday,New Year's Day,
+United Kingdom,London Office,2026-04-03,Friday,Good Friday,
+United Kingdom,London Office,2026-04-06,Monday,Easter Monday,
+United Kingdom,London Office,2026-05-04,Monday,Early May bank holiday,
+United Kingdom,London Office,2026-05-25,Monday,Spring bank holiday,
+United Kingdom,London Office,2026-08-14,Friday,Fernhill Trail Day,Company-wide day off
+United Kingdom,London Office,2026-08-31,Monday,Summer bank holiday,
+United Kingdom,London Office,2026-12-25,Friday,Christmas Day,
+United Kingdom,London Office,2026-12-28,Monday,Boxing Day (substitute day),December 26 falls on a Saturday
+Retail stores,All Fernhill stores (U.S. and Canada),2026-11-26,Thursday,Thanksgiving Day (U.S. stores closed),Canadian stores open; U.S. stores closed
+Retail stores,All Fernhill stores (U.S. and Canada),2026-12-25,Friday,Christmas Day (all stores closed),Stores open on other public holidays with holiday pay at 1.5x or an alternate day off within 60 days
+Retail stores,All Fernhill stores (U.S. and Canada),2026-01-01,Thursday,New Year's Day (all stores closed),

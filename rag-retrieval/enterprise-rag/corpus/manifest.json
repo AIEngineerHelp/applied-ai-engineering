@@ -1,0 +1,624 @@
+[
+  {
+    "id": "ann-london-office-move",
+    "file": "source/ann-london-office-move.md",
+    "title": "Announcement: London office moves to Ropemaker Yard on September 1",
+    "type": "announcement",
+    "format": "md",
+    "department": "Workplace Services",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-08-03",
+    "summary": "August 2026 email announcing the London office move to Unit 4, 19 Ropemaker Yard on September 1, 2026."
+  },
+  {
+    "id": "ann-pto-2026-change",
+    "file": "source/ann-pto-2026-change.md",
+    "title": "Announcement: More time off in 2026",
+    "type": "announcement",
+    "format": "md",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-12-01",
+    "summary": "December 2025 email from the CHRO announcing the 2026 PTO changes, with a before-and-after table by years of service."
+  },
+  {
+    "id": "ar-fy2024",
+    "file": "source/ar-fy2024.md",
+    "title": "Annual Report FY2024",
+    "type": "annual-report",
+    "format": "pdf",
+    "department": "Finance",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2025-03-14",
+    "summary": "FY2024 annual report: revenue $612.4 million, segment, region and channel tables, 46.1% gross margin, $49.6 million operating income, 1,310 employees, risks, sustainability and FY2025 outlook."
+  },
+  {
+    "id": "ar-fy2025",
+    "file": "source/ar-fy2025.md",
+    "title": "Annual Report FY2025",
+    "type": "annual-report",
+    "format": "pdf",
+    "department": "Finance",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-03-13",
+    "summary": "FY2025 annual report: revenue $684.9 million, segment, region, channel and quarterly tables, 47.3% gross margin, $61.0 million operating income, 1,402 employees, risks, sustainability and FY2026 outlook."
+  },
+  {
+    "id": "ctr-msa-kettlewood",
+    "file": "source/ctr-msa-kettlewood.md",
+    "title": "Master Services Agreement — Kettlewood Freight & Fulfilment B.V. (Excerpt)",
+    "type": "contract",
+    "format": "docx",
+    "department": "Legal",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-03-01",
+    "summary": "Excerpt of the master services agreement with Kettlewood Freight & Fulfilment B.V. for European fulfilment: term, service levels, credits, fees, liability and termination."
+  },
+  {
+    "id": "ctr-nda-template",
+    "file": "source/ctr-nda-template.md",
+    "title": "Mutual Non-Disclosure Agreement (Template LGL-NDA-02)",
+    "type": "contract",
+    "format": "docx",
+    "department": "Legal",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-06-01",
+    "version": 2,
+    "summary": "Fernhill's mutual non-disclosure agreement template LGL-NDA-02 with a 2-year disclosure period and 3-year confidentiality obligations."
+  },
+  {
+    "id": "cust-returns-repairs",
+    "file": "source/cust-returns-repairs.html",
+    "title": "Returns and Repairs",
+    "type": "customer-page",
+    "format": "html",
+    "department": "Customer Care",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-03-01",
+    "summary": "Customer returns (60 days unused, 30-day Trail-Tested Guarantee), non-returnable items, flat-rate repair prices and trade-in."
+  },
+  {
+    "id": "cust-warranty",
+    "file": "source/cust-warranty.html",
+    "title": "The Fernhill Warranty",
+    "type": "customer-page",
+    "format": "html",
+    "department": "Customer Care",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-01-15",
+    "summary": "Customer warranty terms by product category: tents 10 years, sleeping bags and pads 5 years, packs lifetime, apparel 2 years, footwear 1 year."
+  },
+  {
+    "id": "faq-hr",
+    "file": "source/faq-hr.md",
+    "title": "HR FAQ",
+    "type": "faq",
+    "format": "md",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-02-02",
+    "summary": "Informal answers to common HR questions on PTO, sick leave, parental leave, hybrid work, pay, benefits and discounts."
+  },
+  {
+    "id": "faq-it",
+    "file": "source/faq-it.md",
+    "title": "IT Help FAQ",
+    "type": "faq",
+    "format": "md",
+    "department": "IT",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-06-15",
+    "summary": "Informal answers to common IT questions on passwords, MFA, VPN errors, hardware, software, AI tools and security reporting."
+  },
+  {
+    "id": "handbook-employee-2026",
+    "file": "source/handbook-employee-2026.md",
+    "title": "Employee Handbook 2026",
+    "type": "handbook",
+    "format": "pdf",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "version": "2026.1",
+    "summary": "The 2026 employee handbook: company overview and headcount, employment basics, hybrid work, pay and benefits, time off, leave, conduct, expenses, security, safety and contacts."
+  },
+  {
+    "id": "min-board-2026-q2",
+    "file": "source/min-board-2026-q2.md",
+    "title": "Minutes of the Board of Directors Meeting, May 14, 2026 (Q2 FY2026)",
+    "type": "minutes",
+    "format": "pdf",
+    "department": "Legal",
+    "access": [
+      "leadership"
+    ],
+    "effectiveDate": "2026-05-14",
+    "summary": "Restricted Board minutes of May 14, 2026: Project Kestrel acquisition indication up to $92 million and preliminary Project Larch restructuring of about 62 positions."
+  },
+  {
+    "id": "min-board-2026-q3",
+    "file": "source/min-board-2026-q3.md",
+    "title": "Minutes of the Board of Directors Meeting, August 20, 2026 (Q3 FY2026)",
+    "type": "minutes",
+    "format": "pdf",
+    "department": "Legal",
+    "access": [
+      "leadership"
+    ],
+    "effectiveDate": "2026-08-20",
+    "summary": "Restricted Board minutes of August 20, 2026: Project Kestrel LOI at $88.5 million and approval of Project Larch eliminating 58 positions with January 12, 2027 notification."
+  },
+  {
+    "id": "playbook-sales-wholesale",
+    "file": "source/playbook-sales-wholesale.md",
+    "title": "Wholesale Sales Playbook 2026",
+    "type": "playbook",
+    "format": "md",
+    "department": "Sales",
+    "access": [
+      "sales"
+    ],
+    "effectiveDate": "2026-01-05",
+    "summary": "Confidential wholesale sales playbook: account tiers, pricing and terms, discount authority by role, incentive programs and deal desk."
+  },
+  {
+    "id": "pol-fn-corporate-card",
+    "file": "source/pol-fn-corporate-card.md",
+    "title": "Corporate Card Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "Finance",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-01-01",
+    "version": 2,
+    "policyNumber": "POL-FN-120",
+    "summary": "Corporate card eligibility (form CC-1), limits by card type, prohibited use, reconciliation within 10 days of statement close and lost-card reporting within 24 hours."
+  },
+  {
+    "id": "pol-fn-procurement",
+    "file": "source/pol-fn-procurement.md",
+    "title": "Procurement Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "Finance",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-07-01",
+    "version": 2,
+    "policyNumber": "POL-FN-110",
+    "summary": "Indirect procurement rules: PO required from US$2,500 (form PR-7), quote and approval levels by contract value up to Board approval at US$5 million, sole source form PR-9."
+  },
+  {
+    "id": "pol-fn-travel-expense",
+    "file": "source/pol-fn-travel-expense.md",
+    "title": "Travel and Expense Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Finance",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "version": 3,
+    "policyNumber": "POL-FN-102",
+    "summary": "Version 3 travel and expense policy: booking rules, cabin classes, per diem and lodging caps by city, expense codes T-110 to T-130, and approval thresholds."
+  },
+  {
+    "id": "pol-hr-parental-leave",
+    "file": "source/pol-hr-parental-leave.md",
+    "title": "Parental Leave Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-07-01",
+    "version": 3,
+    "policyNumber": "POL-HR-021",
+    "summary": "16 weeks of fully paid parental leave for every eligible parent after 90 days of service, plus 6 weeks of birthing-parent recovery, phased return and adoption assistance."
+  },
+  {
+    "id": "pol-hr-performance-reviews",
+    "file": "source/pol-hr-performance-reviews.md",
+    "title": "Performance Review Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "version": 3,
+    "policyNumber": "POL-HR-040",
+    "summary": "The Trail Markers annual review cycle, five-point rating scale, 3.5% merit budget effective April 1, PIPs and appeals."
+  },
+  {
+    "id": "pol-hr-pto-2025",
+    "file": "source/pol-hr-pto-2025.md",
+    "title": "Paid Time Off Policy (2025)",
+    "type": "policy",
+    "format": "docx",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-01-01",
+    "version": 1,
+    "policyNumber": "POL-HR-014",
+    "summary": "Version 1 of the PTO policy (2025): 15/18/22 days at <3, 3–7 and 7+ years of service, 5-day carryover, 8 sick days; superseded on January 1, 2026."
+  },
+  {
+    "id": "pol-hr-pto-2026",
+    "file": "source/pol-hr-pto-2026.md",
+    "title": "Paid Time Off Policy (2026)",
+    "type": "policy",
+    "format": "docx",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "version": 2,
+    "supersedes": "pol-hr-pto-2025",
+    "policyNumber": "POL-HR-014",
+    "summary": "Version 2 of the PTO policy (2026): 18/22/26 days at <5, 5–10 and 10+ years of service, day-one use, 10-day carryover used by March 31, 10 sick days, two Stewardship Days."
+  },
+  {
+    "id": "pol-hr-remote-hybrid",
+    "file": "source/pol-hr-remote-hybrid.md",
+    "title": "Remote and Hybrid Work Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-04-01",
+    "version": 2,
+    "policyNumber": "POL-HR-030",
+    "summary": "Hybrid work at 3 office days a week with anchor days, remote-work approvals, home-office stipends, and up to 20 working days a year abroad via form RW-2."
+  },
+  {
+    "id": "pol-it-acceptable-use",
+    "file": "source/pol-it-acceptable-use.md",
+    "title": "Acceptable Use Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "IT",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-02-01",
+    "version": 3,
+    "policyNumber": "POL-IT-010",
+    "summary": "Rules for using Fernhill systems, software, personal use, USB storage and generative AI tools (Fernhill Assist approved up to Confidential)."
+  },
+  {
+    "id": "pol-it-data-classification-retention",
+    "file": "source/pol-it-data-classification-retention.md",
+    "title": "Data Classification and Retention Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Security",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-10-01",
+    "version": 3,
+    "policyNumber": "POL-IT-005",
+    "summary": "Four classification levels (Public, Internal, Confidential, Restricted), handling rules including AI-tool use, and the record retention schedule."
+  },
+  {
+    "id": "pol-it-information-security",
+    "file": "source/pol-it-information-security.md",
+    "title": "Information Security Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Security",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-02-01",
+    "version": 5,
+    "policyNumber": "POL-IT-001",
+    "summary": "Top-level security policy: MFA, 14-character passwords, access reviews, patch deadlines by severity, VPN, logging, vendor reviews and 1-hour incident reporting."
+  },
+  {
+    "id": "pol-lg-anti-bribery-gifts",
+    "file": "source/pol-lg-anti-bribery-gifts.md",
+    "title": "Anti-Bribery and Gifts Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Legal",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-03-01",
+    "version": 2,
+    "policyNumber": "POL-LG-004",
+    "summary": "Anti-bribery rules and gifts and hospitality limits: US$100 per giver per year for gifts, US$250 per person per event for hospitality, form GH-1, nothing for government officials."
+  },
+  {
+    "id": "pol-lg-code-of-conduct",
+    "file": "source/pol-lg-code-of-conduct.md",
+    "title": "Code of Business Conduct and Ethics",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Legal",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-03-01",
+    "version": 4,
+    "policyNumber": "POL-LG-001",
+    "summary": "Company code of conduct covering respect, safety, conflicts of interest (form COI-1), fair dealing, insider information and speaking up."
+  },
+  {
+    "id": "pol-lg-whistleblower",
+    "file": "source/pol-lg-whistleblower.md",
+    "title": "Whistleblower and Speak Up Policy",
+    "type": "policy",
+    "format": "docx",
+    "department": "Legal",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2024-09-01",
+    "version": 2,
+    "policyNumber": "POL-LG-007",
+    "summary": "How to raise concerns through the Speak Up line (including anonymously), acknowledgement in 5 business days, 60-day investigation target and non-retaliation."
+  },
+  {
+    "id": "pr-q1-fy2026",
+    "file": "source/pr-q1-fy2026.html",
+    "title": "Fernhill Outfitters Reports First Quarter Fiscal 2026 Results",
+    "type": "press-release",
+    "format": "html",
+    "department": "Communications",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-04-30",
+    "summary": "Q1 FY2026 results: revenue $152.3 million (+8.0%), 46.8% gross margin, $10.1 million operating income; outlook reaffirmed at $740–760 million."
+  },
+  {
+    "id": "pr-q2-fy2026",
+    "file": "source/pr-q2-fy2026.html",
+    "title": "Fernhill Outfitters Reports Second Quarter Fiscal 2026 Results",
+    "type": "press-release",
+    "format": "html",
+    "department": "Communications",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-07-30",
+    "summary": "Q2 FY2026 results: revenue $171.8 million (+10.0%), Boise store opened, dividend raised to $0.07, outlook raised to $745–762 million."
+  },
+  {
+    "id": "pr-q3-fy2026",
+    "file": "source/pr-q3-fy2026.html",
+    "title": "Fernhill Outfitters Reports Third Quarter Fiscal 2026 Results",
+    "type": "press-release",
+    "format": "html",
+    "department": "Communications",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-10-29",
+    "summary": "Q3 FY2026 results as first issued: revenue $198.6 million (+11.0%), 48.1% gross margin, operating income $19.4 million, outlook raised to $752–765 million."
+  },
+  {
+    "id": "prc-hr-workplace-investigations",
+    "file": "source/prc-hr-workplace-investigations.md",
+    "title": "Workplace Investigation Procedure",
+    "type": "procedure",
+    "format": "pdf",
+    "department": "HR",
+    "access": [
+      "hr"
+    ],
+    "effectiveDate": "2025-09-01",
+    "version": 2,
+    "policyNumber": "PRC-HR-050",
+    "summary": "Restricted HR procedure PRC-HR-050 for workplace investigations: timelines, investigator selection, interviews, evidence, findings and records."
+  },
+  {
+    "id": "rb-it-laptop-request",
+    "file": "source/rb-it-laptop-request.md",
+    "title": "RB-IT-203: Laptop and Hardware Requests",
+    "type": "runbook",
+    "format": "md",
+    "department": "IT",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2025-11-03",
+    "version": 2,
+    "summary": "Hardware requests on form IT-REQ-04: laptop profiles, lead times, 4-year refresh cycle and returns."
+  },
+  {
+    "id": "rb-it-password-mfa",
+    "file": "source/rb-it-password-mfa.md",
+    "title": "RB-IT-202: Password Reset and MFA",
+    "type": "runbook",
+    "format": "md",
+    "department": "IT",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-02-01",
+    "version": 3,
+    "summary": "Self-service password reset at passwords.fernhill.example, account lockout, Fernhill Verify MFA setup, new and lost phones."
+  },
+  {
+    "id": "rb-it-security-incident-reporting",
+    "file": "source/rb-it-security-incident-reporting.md",
+    "title": "RB-IT-204: Security Incident Reporting",
+    "type": "runbook",
+    "format": "md",
+    "department": "Security",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-02-01",
+    "version": 3,
+    "summary": "What counts as a security incident, reporting within 1 hour to extension 4911, first steps and SEV-1 to SEV-4 severity levels."
+  },
+  {
+    "id": "rb-it-vpn-setup",
+    "file": "source/rb-it-vpn-setup.md",
+    "title": "RB-IT-201: FernGate VPN Setup and Troubleshooting",
+    "type": "runbook",
+    "format": "md",
+    "department": "IT",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-03-02",
+    "version": 4,
+    "summary": "FernGate VPN setup steps, gateways and error codes VPN-809, VPN-412, VPN-691, VPN-720, VPN-1105 and VPN-2040 with fixes."
+  },
+  {
+    "id": "sheet-benefits-2026",
+    "file": "source/sheet-benefits-2026.csv",
+    "title": "2026 Benefits Plan Comparison",
+    "type": "spreadsheet",
+    "format": "csv",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "summary": "2026 benefits plan comparison: medical, dental and vision plans with monthly premiums, deductibles, out-of-pocket maximums and HSA contributions."
+  },
+  {
+    "id": "sheet-dept-budget-fy2026",
+    "file": "source/sheet-dept-budget-fy2026.csv",
+    "title": "FY2026 Department Budget",
+    "type": "spreadsheet",
+    "format": "csv",
+    "department": "Finance",
+    "access": [
+      "finance"
+    ],
+    "effectiveDate": "2026-01-01",
+    "summary": "Restricted FY2026 department budget by cost center: FTEs, personnel and non-personnel opex, and capex (US$ thousands)."
+  },
+  {
+    "id": "sheet-holidays-2026",
+    "file": "source/sheet-holidays-2026.csv",
+    "title": "2026 Holiday Calendar by Office",
+    "type": "spreadsheet",
+    "format": "csv",
+    "department": "HR",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-01-01",
+    "summary": "2026 company holidays by office group (United States, Canada, United Kingdom, retail stores), including Fernhill Trail Day on August 14."
+  },
+  {
+    "id": "sheet-office-locations",
+    "file": "source/sheet-office-locations.csv",
+    "title": "Office Locations Directory",
+    "type": "spreadsheet",
+    "format": "csv",
+    "department": "Workplace Services",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-09-30",
+    "summary": "Office directory with addresses, phone numbers, site leads, time zones and headcount at September 30, 2026, including the new London address."
+  },
+  {
+    "id": "sheet-salary-bands-2026",
+    "file": "source/sheet-salary-bands-2026.csv",
+    "title": "2026 Salary Bands by Level",
+    "type": "spreadsheet",
+    "format": "csv",
+    "department": "HR",
+    "access": [
+      "hr"
+    ],
+    "effectiveDate": "2026-04-01",
+    "summary": "Restricted 2026 salary bands by level and pay zone with minimum, midpoint and maximum, plus hourly ranges."
+  },
+  {
+    "id": "spec-fh-bc-340",
+    "file": "source/spec-fh-bc-340.html",
+    "title": "Basecamp 4 Family Tent (FH-BC-340)",
+    "type": "product-spec",
+    "format": "html",
+    "department": "Product",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-01-15",
+    "summary": "Product page and specification table for the Basecamp 4 Family Tent, SKU FH-BC-340."
+  },
+  {
+    "id": "spec-fh-fw-118",
+    "file": "source/spec-fh-fw-118.html",
+    "title": "Ridgeline Mid Waterproof Hiking Boot (FH-FW-118)",
+    "type": "product-spec",
+    "format": "html",
+    "department": "Product",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-01-15",
+    "summary": "Product page and specification table for the Ridgeline Mid Waterproof Hiking Boot, SKU FH-FW-118."
+  },
+  {
+    "id": "spec-fh-pk-655",
+    "file": "source/spec-fh-pk-655.html",
+    "title": "Switchback 55 Backpack (FH-PK-655)",
+    "type": "product-spec",
+    "format": "html",
+    "department": "Product",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-01-15",
+    "summary": "Product page and specification table for the Switchback 55 Backpack, SKU FH-PK-655."
+  },
+  {
+    "id": "spec-fh-tr-220",
+    "file": "source/spec-fh-tr-220.html",
+    "title": "Trailhead 2 Ultralight Tent (FH-TR-220)",
+    "type": "product-spec",
+    "format": "html",
+    "department": "Product",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-01-15",
+    "summary": "Product page and specification table for the Trailhead 2 Ultralight Tent, SKU FH-TR-220."
+  }
+]

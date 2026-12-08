@@ -1,0 +1,263 @@
+{
+  "generatedAt": "2026-11-14T14:07:05.562Z",
+  "embedModel": "gemini-embedding-2",
+  "pairs": [
+    {
+      "a": "What was Fernhill's total revenue in FY2024?",
+      "b": "What was Fernhill's total revenue in FY2025?",
+      "role": "guest",
+      "sameAnswer": false,
+      "similarity": 0.9372326247479988,
+      "keyTermsMatch": false,
+      "evidenceMatch": false,
+      "keyTerms": [
+        [
+          "fy2024"
+        ],
+        [
+          "fy2025"
+        ]
+      ],
+      "note": "Near-duplicate of q50 with a different answer. Only the year differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "How many PTO days do employees with less than 5 years of service get?",
+      "b": "How many PTO days do employees with 5 to 10 years of service get?",
+      "role": "employee",
+      "sameAnswer": false,
+      "similarity": 0.9357377453469998,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "5"
+        ],
+        [
+          "10",
+          "5"
+        ]
+      ],
+      "note": "Near-duplicate of q52 with a different answer. Only the service tier differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "What is the meals per diem in London?",
+      "b": "What is the meals per diem in Paris?",
+      "role": "employee",
+      "sameAnswer": false,
+      "similarity": 0.8841682189410005,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "london"
+        ],
+        [
+          "paris"
+        ]
+      ],
+      "note": "Near-duplicate of q54 with a different answer. Only the city differs; London also changes in the update demo. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "How long is the warranty on Fernhill tents?",
+      "b": "How long is the warranty on Fernhill footwear?",
+      "role": "guest",
+      "sameAnswer": false,
+      "similarity": 0.897386688344999,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Near-duplicate of q56 with a different answer. Only the product category differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "What was Fernhill's gross margin in Q2 FY2026?",
+      "b": "What was Fernhill's gross margin in Q3 FY2026?",
+      "role": "guest",
+      "sameAnswer": false,
+      "similarity": 0.9495643207360002,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "fy2026",
+          "q2"
+        ],
+        [
+          "fy2026",
+          "q3"
+        ]
+      ],
+      "note": "Near-duplicate of q58 with a different answer. Only the quarter differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "What is the employee-only monthly premium for the Fernhill PPO 500 plan?",
+      "b": "What is the employee-only monthly premium for the Fernhill HDHP 3000 plan?",
+      "role": "employee",
+      "sameAnswer": false,
+      "similarity": 0.917534054476001,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "500"
+        ],
+        [
+          "3000"
+        ]
+      ],
+      "note": "Near-duplicate of q60 with a different answer. Only the plan name differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "What is the single-transaction limit on a Standard corporate card?",
+      "b": "What is the single-transaction limit on an Executive corporate card?",
+      "role": "employee",
+      "sameAnswer": false,
+      "similarity": 0.884465459567,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "standard"
+        ],
+        [
+          "executive"
+        ]
+      ],
+      "note": "Near-duplicate of q62 with a different answer. Only the card type differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "How many employees did Fernhill have at the end of FY2024?",
+      "b": "How many employees did Fernhill have at the end of FY2025?",
+      "role": "guest",
+      "sameAnswer": false,
+      "similarity": 0.9500429613999998,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "fy2024"
+        ],
+        [
+          "fy2025"
+        ]
+      ],
+      "note": "Near-duplicate of q64 with a different answer. Only the year differs. A semantic cache with a loose similarity threshold will return the wrong cached answer."
+    },
+    {
+      "a": "How do I reset my password?",
+      "b": "I forgot my password, what do I do?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.9554306406289992,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q66; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "How do I report a phishing email?",
+      "b": "I got a suspicious email but didn't click anything. How do I flag it?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.8822331890930006,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q68; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "What is the return window for unused items?",
+      "b": "How many days do I have to send back gear I haven't used?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.845803978104,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q70; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "How long is paid parental leave?",
+      "b": "How many weeks of paid leave do new parents get?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.9363347467409998,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q72; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "What is the limit on gifts from suppliers?",
+      "b": "How much can a vendor's gift be worth before I have to turn it down?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.8933694126369996,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q74; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "How do I request a new laptop?",
+      "b": "Where do I order a replacement computer?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.8249056856859999,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q76; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "When is payday?",
+      "b": "What dates do we get paid each month?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.8826406876890001,
+      "keyTermsMatch": true,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [],
+        []
+      ],
+      "note": "Paraphrase of q78; same answer, so a cache hit is correct."
+    },
+    {
+      "a": "What is the 401(k) match?",
+      "b": "How much does Fernhill put into my U.S. retirement plan?",
+      "role": "employee",
+      "sameAnswer": true,
+      "similarity": 0.7442399031219994,
+      "keyTermsMatch": false,
+      "evidenceMatch": true,
+      "keyTerms": [
+        [
+          "401"
+        ],
+        []
+      ],
+      "note": "Paraphrase of q80; same answer, so a cache hit is correct."
+    }
+  ]
+}

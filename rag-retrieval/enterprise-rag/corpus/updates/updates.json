@@ -1,0 +1,33 @@
+[
+  {
+    "id": "pol-fn-travel-expense-v4",
+    "file": "updates/pol-fn-travel-expense-v4.md",
+    "title": "Travel and Expense Policy",
+    "type": "policy",
+    "format": "pdf",
+    "department": "Finance",
+    "access": [
+      "employee"
+    ],
+    "effectiveDate": "2026-11-01",
+    "version": 4,
+    "supersedes": "pol-fn-travel-expense",
+    "policyNumber": "POL-FN-102",
+    "summary": "Version 4 travel and expense policy: London per diem raised to £82 and lodging cap to £265; VP approval above US$5,000 and new CFO approval above US$15,000."
+  },
+  {
+    "id": "pr-q3-fy2026-corrected",
+    "file": "updates/pr-q3-fy2026-corrected.html",
+    "title": "CORRECTED: Fernhill Outfitters Reports Third Quarter Fiscal 2026 Results",
+    "type": "press-release",
+    "format": "html",
+    "department": "Communications",
+    "access": [
+      "public"
+    ],
+    "effectiveDate": "2026-11-05",
+    "version": 2,
+    "supersedes": "pr-q3-fy2026",
+    "summary": "Corrected Q3 FY2026 results release: operating income restated from $19.4 million to $18.7 million (9.4% of revenue); other figures unchanged."
+  }
+]
