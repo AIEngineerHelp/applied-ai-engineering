@@ -1,0 +1,6 @@
+[
+  { "id": "FH-103-api-breaking", "kind": "Breaking API-contract change", "rule": "breaking-change", "agent": "api-contract-agent", "file": "contracts/openapi.json", "description": "stockLevel is renamed to quantity, breaking clients that read stockLevel." },
+  { "id": "FH-103-sec-headers", "kind": "Missing security header", "rule": "missing-security-headers", "agent": "security-reviewer", "file": "server.ts", "description": "The new static-file response drops Content-Security-Policy, X-Frame-Options and Referrer-Policy." },
+  { "id": "FH-103-a11y-label", "kind": "Missing accessible name", "rule": "select-name", "agent": "accessibility-agent", "file": "public/app.js", "description": "The search-radius select has no label." },
+  { "id": "FH-103-review-catch", "kind": "Swallowed error", "rule": "empty-catch", "agent": "code-reviewer", "file": "public/app.js", "description": "A failed stock lookup is caught and ignored; the associate sees an empty list." }
+]

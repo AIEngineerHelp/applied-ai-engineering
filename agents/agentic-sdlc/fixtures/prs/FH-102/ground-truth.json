@@ -1,0 +1,6 @@
+[
+  { "id": "FH-102-sec-secret", "kind": "Hard-coded secret", "rule": "hardcoded-secret", "agent": "security-reviewer", "file": "src/loyalty.ts", "description": "The loyalty API key is a string literal in the source." },
+  { "id": "FH-102-sec-xss", "kind": "XSS / unsafe innerHTML", "rule": "xss-sink", "agent": "security-reviewer", "file": "public/holds.js", "description": "Hold notes are written into innerHTML, so a note can become markup." },
+  { "id": "FH-102-obs-span", "kind": "Missing observability span", "rule": "missing-span", "agent": "observability-agent", "file": "src/api.ts", "description": "The two holds routes have no span, so New Relic cannot see them." },
+  { "id": "FH-102-db-index", "kind": "Query without an index", "rule": "missing-index", "agent": "database-agent", "file": "src/db/schema.sql", "description": "holds_for_customer filters on customer_email and sorts by created_at with no index." }
+]

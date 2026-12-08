@@ -1,0 +1,46 @@
+# Agentic review: runs the orchestrator on every pull request.
+#
+# SHIPPED, NOT ENABLED. This file sits in agent-pack/workflows/, not in .github/workflows/,
+# so it never runs in this repository. Copy it into the target repository's .github/workflows/
+# (scripts/install-pack.ts does that only with --with-workflow) after reading it.
+#
+# What it does: checks out the pull request, runs the specialists the changed files need, the
+# five quality gates in order and the observability check (check only: no fixes, no model calls,
+# no secrets), and posts the summary as a PR comment. It never approves or merges.
+# It assumes this example is vendored into the repository at tools/agentic-sdlc/ and that the
+# repository is shaped like sample-app/ (server.ts, src/, public/, contracts/). Adjust
+# AGENTIC_SDLC_DIR and the checks for your own layout.
+name: agentic-review
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review]
+permissions:
+  contents: read         # check only: this workflow never pushes
+  pull-requests: write   # the orchestrator posts its summary
+env:
+  AGENTIC_SDLC_DIR: tools/agentic-sdlc
+concurrency:
+  group: agentic-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  review:
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the review tools
+        run: npm ci --prefix "$AGENTIC_SDLC_DIR" && npx --prefix "$AGENTIC_SDLC_DIR" playwright install --with-deps chromium
+      - name: Run the gates (check only)
+        run: node --import "$AGENTIC_SDLC_DIR/node_modules/tsx/dist/loader.mjs" "$AGENTIC_SDLC_DIR/scripts/review-pr.ts" --repo . --base origin/${{ github.event.pull_request.base.ref }} --summary summary.md
+      - name: Post the summary
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --body-file summary.md

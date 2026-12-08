@@ -1,0 +1,43 @@
+# Starter-kit CI: the gates every pull request clears, for agents and humans alike.
+name: ci
+on:
+  pull_request:
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Coverage gate (80% lines)
+        run: node --experimental-strip-types --test --experimental-test-coverage --test-coverage-lines=80 tests/*.test.ts
+  new-relic-preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: New Relic pre-flight
+        # Checks the app name and the licence-key secret reference in the service descriptor.
+        run: |
+          grep -q "NEW_RELIC_APP_NAME" infra/service.yaml
+          grep -A1 "NEW_RELIC_LICENSE_KEY" infra/service.yaml | grep -q "secretRef"

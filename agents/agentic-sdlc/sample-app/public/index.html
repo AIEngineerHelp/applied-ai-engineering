@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fernhill Associate</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <span class="brand">Fernhill Associate</span>
+      <span class="store">Kendal store</span>
+    </header>
+    <main>
+      <h1>Find a product</h1>
+      <p class="lede">Search the whole range, check stock in other stores and order it in for the customer.</p>
+      <form id="search" role="search">
+        <label for="q">Product, category or colour</label>
+        <div class="row">
+          <input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. rain jacket" />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Products</h2>
+        <ul id="results" class="grid"></ul>
+      </section>
+      <section id="stock" aria-live="polite"></section>
+    </main>
+  </body>
+</html>

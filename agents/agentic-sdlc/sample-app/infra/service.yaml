@@ -1,0 +1,15 @@
+# Deployment descriptor for the store-associate service (illustrative; nothing here is deployed).
+service: fernhill-associate
+runtime: nodejs22
+port: 4340
+healthCheck:
+  path: /api/products
+  intervalSeconds: 15
+resources:
+  cpu: "0.5"
+  memory: 512Mi
+env:
+  - name: NEW_RELIC_APP_NAME
+    value: fernhill-associate
+  - name: NEW_RELIC_LICENSE_KEY
+    secretRef: newrelic-license

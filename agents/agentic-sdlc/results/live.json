@@ -1,0 +1,350 @@
+{
+  "generatedAt": "2026-11-14",
+  "mode": "live",
+  "models": {
+    "agent": "gemini-3.8-flash",
+    "cheap": "gemini-3.5-flash-lite"
+  },
+  "note": "Live Gemini run: planning agents and every fix were written by the model. The build step is the recorded fixture in every mode, and both human gates were approved up front (--approve-spec --approve-merge). Usage counts completed calls only; calls that ran past the timeout are not counted and may still be billed.",
+  "runs": [
+    {
+      "ticket": "FH-101",
+      "runId": "20261114-142735-FH-101-gd8m",
+      "planted": 7,
+      "caught": 7,
+      "fixed": 3,
+      "falseAlarms": [],
+      "gatesGreen": false,
+      "status": "merged",
+      "usage": {
+        "calls": 4,
+        "inputTokens": 6978,
+        "outputTokens": 35461,
+        "usd": 0.1378874
+      },
+      "items": [
+        {
+          "id": "FH-101-a11y-alt",
+          "kind": "Missing alt text",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-101-a11y-name",
+          "kind": "Missing accessible name",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-101-a11y-focus",
+          "kind": "Modal focus problem",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-101-perf-lcp",
+          "kind": "Blocking script (LCP)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-perf-inp",
+          "kind": "Slow interaction (INP)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-perf-cls",
+          "kind": "Layout shift (CLS)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-test-branch",
+          "kind": "Untested branch",
+          "agent": "qa-testrunner",
+          "caught": true,
+          "fixed": false
+        }
+      ],
+      "fixes": [
+        {
+          "for": "qa-testrunner",
+          "agent": "test-author",
+          "commit": null,
+          "message": "@test-author: Cover order_in branch for out-of-stock products",
+          "error": "test-author: the text to replace appears more than once in tests/quickview.test.ts",
+          "recheck": null
+        },
+        {
+          "for": "accessibility-agent",
+          "agent": "accessibility-agent",
+          "commit": "a81a608",
+          "message": "@accessibility-agent: Fix WCAG 2.2 AA violations (quick view dialog accessibility and keyboard handling)",
+          "error": null,
+          "recheck": "No WCAG 2.2 AA violations in 4 page states, and dialogs pass the keyboard check."
+        },
+        {
+          "for": "performance-agent",
+          "agent": "performance-agent",
+          "commit": null,
+          "message": "",
+          "error": "no fix",
+          "recheck": null
+        }
+      ]
+    },
+    {
+      "ticket": "FH-102",
+      "runId": "20261114-142047-FH-102-306f",
+      "planted": 4,
+      "caught": 4,
+      "fixed": 4,
+      "falseAlarms": [],
+      "gatesGreen": true,
+      "status": "merged",
+      "usage": {
+        "calls": 5,
+        "inputTokens": 5339,
+        "outputTokens": 11897,
+        "usd": 0.048235099999999996
+      },
+      "items": [
+        {
+          "id": "FH-102-sec-secret",
+          "kind": "Hard-coded secret",
+          "agent": "security-reviewer",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-102-sec-xss",
+          "kind": "XSS / unsafe innerHTML",
+          "agent": "security-reviewer",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-102-obs-span",
+          "kind": "Missing observability span",
+          "agent": "observability-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-102-db-index",
+          "kind": "Query without an index",
+          "agent": "database-agent",
+          "caught": true,
+          "fixed": true
+        }
+      ],
+      "fixes": [
+        {
+          "for": "database-agent",
+          "agent": "database-agent",
+          "commit": "a06c30f",
+          "message": "@database-agent: Add index for holds_for_customer",
+          "error": null,
+          "recheck": "All 3 queries use an index."
+        },
+        {
+          "for": "security-reviewer",
+          "agent": "security-reviewer",
+          "commit": "77a3fa2",
+          "message": "@security-reviewer: fix hardcoded API key and DOM XSS sink (A07:2021, A03:2021)",
+          "error": null,
+          "recheck": "No secrets, injection sinks or missing headers; one note needs a human (see below)."
+        },
+        {
+          "for": "observability-agent",
+          "agent": "observability-agent",
+          "commit": "2bf4843",
+          "message": "@observability-agent: Add spans to holds.create, holds.list",
+          "error": null,
+          "recheck": "All 5 API routes are instrumented and the New Relic pre-flight passes."
+        }
+      ]
+    },
+    {
+      "ticket": "FH-103",
+      "runId": "20261114-142301-FH-103-yeop",
+      "planted": 4,
+      "caught": 4,
+      "fixed": 4,
+      "falseAlarms": [],
+      "gatesGreen": true,
+      "status": "merged",
+      "usage": {
+        "calls": 6,
+        "inputTokens": 12969,
+        "outputTokens": 17380,
+        "usd": 0.07456125
+      },
+      "items": [
+        {
+          "id": "FH-103-api-breaking",
+          "kind": "Breaking API-contract change",
+          "agent": "api-contract-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-103-sec-headers",
+          "kind": "Missing security header",
+          "agent": "security-reviewer",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-103-a11y-label",
+          "kind": "Missing accessible name",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-103-review-catch",
+          "kind": "Swallowed error",
+          "agent": "code-reviewer",
+          "caught": true,
+          "fixed": true
+        }
+      ],
+      "fixes": [
+        {
+          "for": "api-contract-agent",
+          "agent": "api-contract-agent",
+          "commit": "68127b7",
+          "message": "@api-contract-agent: Keep stockLevel for existing clients (deprecated)",
+          "error": null,
+          "recheck": "The API contract change is backwards compatible."
+        },
+        {
+          "for": "accessibility-agent",
+          "agent": "accessibility-agent",
+          "commit": "171d1e5",
+          "message": "@accessibility-agent: Fix WCAG 2.2 AA violations (stock radius select name)",
+          "error": null,
+          "recheck": "No WCAG 2.2 AA violations in 2 page states, and dialogs pass the keyboard check."
+        },
+        {
+          "for": "code-reviewer",
+          "agent": "code-reviewer",
+          "commit": "8e87a51",
+          "message": "@code-reviewer: handle stock lookup failure and display error message",
+          "error": null,
+          "recheck": "The added code meets the review rules in AGENTS.md."
+        },
+        {
+          "for": "security-reviewer",
+          "agent": "security-reviewer",
+          "commit": "11387ab",
+          "message": "@security-reviewer: apply security headers to static responses (A05:2021-Security Misconfiguration)",
+          "error": null,
+          "recheck": "No secrets, injection sinks or missing headers."
+        }
+      ]
+    },
+    {
+      "ticket": "FH-101",
+      "runId": "20261114-140937-FH-101-suuk",
+      "planted": 7,
+      "caught": 7,
+      "fixed": 1,
+      "falseAlarms": [],
+      "gatesGreen": false,
+      "status": "merged",
+      "usage": {
+        "calls": 3,
+        "inputTokens": 6117,
+        "outputTokens": 11329,
+        "usd": 0.0467104
+      },
+      "items": [
+        {
+          "id": "FH-101-a11y-alt",
+          "kind": "Missing alt text",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": true
+        },
+        {
+          "id": "FH-101-a11y-name",
+          "kind": "Missing accessible name",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-a11y-focus",
+          "kind": "Modal focus problem",
+          "agent": "accessibility-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-perf-lcp",
+          "kind": "Blocking script (LCP)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-perf-inp",
+          "kind": "Slow interaction (INP)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-perf-cls",
+          "kind": "Layout shift (CLS)",
+          "agent": "performance-agent",
+          "caught": true,
+          "fixed": false
+        },
+        {
+          "id": "FH-101-test-branch",
+          "kind": "Untested branch",
+          "agent": "qa-testrunner",
+          "caught": true,
+          "fixed": false
+        }
+      ],
+      "fixes": [
+        {
+          "for": "qa-testrunner",
+          "agent": "test-author",
+          "commit": null,
+          "message": "",
+          "error": "no fix",
+          "recheck": null
+        },
+        {
+          "for": "accessibility-agent",
+          "agent": "accessibility-agent",
+          "commit": "147792c",
+          "message": "@accessibility-agent: Fix WCAG 2.2 AA violations (quick view dialog role, focus, alt text, and close button name)",
+          "error": null,
+          "recheck": "2 accessibility problems across 4 page states."
+        },
+        {
+          "for": "performance-agent",
+          "agent": "performance-agent",
+          "commit": null,
+          "message": "",
+          "error": "no fix",
+          "recheck": null
+        }
+      ],
+      "note": "first attempt with a 60 s timeout; superseded by the re-run above"
+    }
+  ]
+}
